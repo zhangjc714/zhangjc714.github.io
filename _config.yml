@@ -1,0 +1,16 @@
+url: "https://zhangjc714.github.io"
+baseurl: ""
+encoding: utf-8
+kramdown:
+  input: Kramdown
+
+collections:
+  publications:
+    output: false
+
+exclude:
+  - preview.bat
+  - .jekyll-cache
+  - README.md
+  - Gemfile
+  - Gemfile.lock

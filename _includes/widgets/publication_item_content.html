@@ -1,0 +1,22 @@
+{% assign paper = include.item %}
+{% assign paper_title = paper.title[page.lang] | default: paper.title.en %}
+{% assign venue = paper.venue[page.lang] | default: paper.venue.en %}
+{% assign authors = paper.authors %}
+{% if page.lang == "en" %}
+    {% assign authors = paper.authors_en | default: authors %}
+{% endif %}
+<h5 class="mt-0 mb-1 font-weight-normal" lang="{% if paper.title[page.lang] %}{{ locale.html_lang }}{% else %}en{% endif %}">{{ paper_title | escape }}</h5>
+<p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=authors %}</p>
+<p class="mt-0 mb-0 small">
+    <i>{{ venue | escape }}</i>{% if paper.issue %}, {{ paper.issue | escape }}{% endif %}, {{ paper.year }}
+    {% if paper.online_first %}({{ locale.online_first }}){% endif %}
+    {% if paper.note == "best_student_paper" %}
+    <span class="badge badge-pill badge-success">{{ locale.best_student_paper }}</span>
+    {% endif %}
+</p>
+<p class="small pb-0 mb-0 lh-125 text-muted abstract-links">
+    <a href="{{ paper.url_external | escape }}" target="_blank" rel="noopener">[{{ locale.paper }}]</a>
+    {% if paper.code %}
+    <a href="{{ paper.code | escape }}" target="_blank" rel="noopener">[{{ locale.code }}]</a>
+    {% endif %}
+</p>

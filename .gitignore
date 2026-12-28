@@ -1,0 +1,17 @@
+# Jekyll output and caches
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Local Bundler files
+/.bundle/
+/vendor/bundle/
+
+# Local settings, logs, and filesystem metadata
+/.env
+/.env.local
+/*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

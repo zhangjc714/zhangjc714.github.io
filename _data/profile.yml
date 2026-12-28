@@ -1,0 +1,87 @@
+name:
+  en: Jingchuan Zhang
+  zh: 张敬川
+location:
+  en: China
+  zh: 中国
+institution:
+  en: Northeastern University
+  zh: 东北大学
+email: zhangjc@stumail.neu.edu.cn
+portrait_url:
+links:
+  - title: Google Scholar
+    icon: fa-google-scholar
+    url: "https://scholar.google.com/citations?user=TRS6FiQAAAAJ&hl=en"
+  - title: ORCID
+    icon: fa-orcid
+    url: https://orcid.org/0009-0001-2340-4978
+  - title: GitHub
+    icon: fa-github
+    url: https://github.com/zhangjc714
+
+short_bio:
+  en: >-
+    <p>I use evolutionary ensemble learning and spatiotemporal graph networks to model steel production. I also study physics-informed sequence models for fault diagnosis and large-scale evolutionary algorithms for coordinating industrial operations.</p>
+  zh: >-
+    <p>我使用进化集成学习和时空图神经网络对钢铁生产过程建模，也研究用于故障诊断的物理信息时序模型和用于多工序协同操作的大规模进化算法。</p>
+
+education:
+  - name:
+      en: Northeastern University
+      zh: 东北大学
+    logo: /assets/images/badges/neu.jpg
+    dept:
+      en: Control Science and Engineering (Systems Engineering)
+      zh: 控制科学与工程（系统工程）
+    position:
+      en: Doctoral studies
+      zh: 博士阶段
+    date:
+      en: Sep. 2022 - Dec. 2026
+      zh: 2022.09 – 2026.12
+  - name:
+      en: Northeastern University
+      zh: 东北大学
+    logo: /assets/images/badges/neu.jpg
+    dept:
+      en: Control Science and Engineering (Systems Engineering)
+      zh: 控制科学与工程（系统工程）
+    position:
+      en: Master's stage
+      zh: 硕士阶段
+    date:
+      en: Sep. 2020 - Jun. 2022
+      zh: 2020.09 – 2022.06
+  - name:
+      en: Tiangong University
+      zh: 天津工业大学
+    logo: /assets/images/badges/tiangong.png
+    position:
+      en: B.Eng. in Automation
+      zh: 工学学士 · 自动化
+    date:
+      en: Sep. 2016 - Jun. 2020
+      zh: 2016.09 – 2020.06
+
+awards:
+  - name:
+      en: Second Prize, 6th Liaoning Artificial Intelligence Application Competition
+      zh: 第六届辽宁省人工智能应用大赛二等奖
+    date: 2026
+  - name:
+      en: Best Student Paper Award, DOCS 2024
+      zh: DOCS 2024 最佳学生论文奖
+    date: 2024
+  - name:
+      en: First Prize, 5th Liaoning Artificial Intelligence Application Competition
+      zh: 第五届辽宁省人工智能应用大赛一等奖
+    date: 2024
+  - name:
+      en: Third Prize, 4th Liaoning Artificial Intelligence Application Competition
+      zh: 第四届辽宁省人工智能应用大赛三等奖
+    date: 2023
+  - name:
+      en: MCM/ICM Finalist (undergraduate team advisor)
+      zh: 指导本科生团队获 MCM/ICM 特等奖提名（Finalist）
+    date: 2023

@@ -1,0 +1,273 @@
+@charset "utf-8";
+body {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    padding-top: 5.0rem;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-weight: 700;
+}
+
+.card {
+    border-radius: 0.8rem!important;
+}
+
+.card-img-overlay {
+    border-radius: 0.8rem!important;
+}
+
+.rounded-xl {
+    border-radius: 0.8rem!important;
+}
+
+.rounded-xl-bottom {
+    border-bottom-right-radius: 0.8rem !important;
+    border-bottom-left-radius: 0.8rem !important;
+}
+
+.rounded-xl-top {
+    border-top-left-radius: 0.8rem !important;
+    border-top-right-radius: 0.8rem !important;
+}
+
+
+.text-profile-position {
+    font-weight: 400;
+}
+
+.text-profile-bio {
+    /* font-family: "Raleway"; */
+    font-weight: 400;
+}
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.6) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.inline-badge {
+    height: 16px;
+    vertical-align: -10%;
+    margin-right: 2px;
+    line-break: unset;
+}
+
+.no-break {
+    white-space: nowrap;
+}
+
+.cover-image {
+    width: 180px;
+    max-height: 120px;
+}
+
+.abstract-body {
+    min-height: 100px;
+}
+
+.industry-article h2 {
+    font-size: 1.25rem;
+    margin: 1.25rem 0 0.5rem;
+}
+
+.industry-article table {
+    width: 100%;
+    margin-bottom: 1rem;
+    font-size: 0.925rem;
+}
+
+.industry-article th, .industry-article td {
+    padding: 0.5rem;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: top;
+}
+
+.industry-article th {
+    background-color: #f8f9fa;
+}
+
+.industry-article th:first-child {
+    min-width: 5.5em;
+}
+
+.industry-article > :last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 420px) {
+    .industry-article table {
+        font-size: 0.8125rem;
+    }
+
+    .industry-article th, .industry-article td {
+        padding: 0.5rem 0.2rem;
+    }
+}
+
+img.lazy {
+    background-image: url('images/loading.gif');
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 50px 50px;
+    min-height: 80px;
+}
+
+div.lazy {
+    background-image: url('images/loading.gif');
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 50px 50px;
+    min-height: 80px;
+}
+
+.badge-publication {
+    font-size: 100%;
+}
+
+.profile-card {
+    top: 5rem;
+    padding: 1.5rem 1.5rem 1rem;
+    color: #494e52;
+    font-size: 0.9375rem;
+}
+
+.profile-portrait {
+    width: min(9.5rem, 100%);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #eef0f1;
+    padding: 4px;
+    margin-bottom: 1rem;
+}
+
+.profile-placeholder {
+    background:
+        radial-gradient(ellipse 20% 21% at 50% 41%, #afb4b7 97%, transparent),
+        radial-gradient(ellipse 40% 31% at 50% 95%, #afb4b7 98%, transparent),
+        #e5e7e8;
+    background-clip: content-box;
+    background-origin: content-box;
+}
+
+.profile-email {
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+
+.profile-row {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.375rem 0;
+    color: inherit;
+}
+
+.profile-row i {
+    flex-shrink: 0;
+}
+
+.profile-row .fa-orcid {
+    color: #a6ce39;
+}
+
+@media (min-width: 1200px) {
+    .profile-card {
+        padding-inline: 1.25rem;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .home-sidebar {
+        min-width: 17.5rem;
+    }
+
+    .home-content {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .profile-card {
+        padding-inline: 1rem;
+    }
+
+    .profile-links {
+        font-size: 0.875rem;
+    }
+
+    .profile-row {
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .profile-portrait {
+        width: 6rem;
+    }
+
+    .profile-row {
+        min-height: 2.75rem;
+    }
+}
+
+.carousel button {
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.carousel button:focus {
+    outline: none;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+
+.carousel-indicators button {
+    box-sizing: content-box;
+    flex: 0 1 auto;
+    width: 30px;
+    height: 3px;
+    padding: 0;
+    margin: 0 3px;
+    cursor: pointer;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    opacity: 0.5;
+    transition: opacity 0.6s ease;
+}
+
+.carousel-indicators button.active {
+    opacity: 1;
+}
+
+.carousel-indicators button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+.carousel-control-prev:focus-visible .carousel-control-prev-icon,
+.carousel-control-next:focus-visible .carousel-control-next-icon {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+    border-radius: 2px;
+    box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-indicators button {
+        transition: none;
+    }
+}

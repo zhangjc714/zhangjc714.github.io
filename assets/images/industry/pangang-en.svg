@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 212" lang="en" font-family="Arial, Microsoft YaHei, sans-serif" font-size="15" fill="#344450">
+<title>Weekly means at Xichang No. 2, January–September 2023</title>
+<rect width="330" height="212" fill="white"/>
+<text x="36" y="17" text-anchor="start" fill="#16649b" font-weight="bold">Stability score</text>
+<text x="322" y="17" text-anchor="end" fill="#344450">Weekly, 2023</text>
+<path d="M36 88H322" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="93" text-anchor="end" fill="#344450">60</text>
+<path d="M36 63.2H322" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="68.2" text-anchor="end" fill="#344450">70</text>
+<path d="M36 38.4H322" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="43.4" text-anchor="end" fill="#344450">80</text>
+<path d="M36 29.4L43.5 44.4L51.1 29.9L58.6 33.9L66.1 32.2L73.6 33.8L81.2 45.6L88.7 44.5L96.2 70.4L103.7 76.8L111.3 63L118.8 59.4L126.3 53.6L133.8 43.1L141.4 33.5L148.9 30.9L156.4 30.5L163.9 30.3L171.5 45.1L179 45.4L186.5 30.5L194.1 34.4L201.6 29.8L209.1 31.4L216.6 34.4L224.2 42.8L231.7 38.7L239.2 35L246.7 34.4L254.3 42L261.8 37L269.3 40.8L276.8 38.3L284.4 33.3L291.9 36.1L299.4 33.9L306.9 36.1L314.5 35.4L322 32.9" fill="none" stroke="#16649b" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="110" text-anchor="start" fill="#b75419" font-weight="bold">Productivity (t/m³/day)</text>
+<path d="M36 174.1H322" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="179.1" text-anchor="end" fill="#344450">2.0</text>
+<path d="M36 146.6H322" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="151.6" text-anchor="end" fill="#344450">2.4</text>
+<path d="M36 119H322" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="124" text-anchor="end" fill="#344450">2.8</text>
+<path d="M36 133.6L43.5 145.2L51.1 132.1L58.6 135.7L66.1 132.1L73.6 130.9L81.2 143.4L88.7 143L96.2 168L103.7 173.1L111.3 160.3L118.8 158.3L126.3 172.7L133.8 152.1L141.4 131.4L148.9 126.1L156.4 124.3L163.9 125.4L171.5 131.9L179 126.2L186.5 129.6L194.1 128.1L201.6 126.1L209.1 128L216.6 130.9L224.2 145.8L231.7 128.8L239.2 135.5L246.7 136.3L254.3 143.5L261.8 140.5L269.3 134.7L276.8 137.6L284.4 130.3L291.9 129.2L299.4 129.8L306.9 134.6L314.5 135.7L322 128.5" fill="none" stroke="#b75419" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="202" text-anchor="middle" fill="#344450">Jan</text>
+<text x="98" y="202" text-anchor="middle" fill="#344450">Mar</text>
+<text x="164" y="202" text-anchor="middle" fill="#344450">May</text>
+<text x="229" y="202" text-anchor="middle" fill="#344450">Jul</text>
+<text x="295" y="202" text-anchor="middle" fill="#344450">Sep</text>
+</svg>

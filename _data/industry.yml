@@ -1,0 +1,45 @@
+- id: pangang
+  title:
+    en: Monitoring blast furnace stability
+    zh: 高炉炉况稳定性监测
+  partner:
+    en: Pangang Group
+    zh: 攀钢集团
+  years: 2020–2024
+  work:
+    en: >-
+      I built and deployed a monitoring system that combines three models into one furnace stability score. I aligned sensor readings to account for process delays and used differential evolution to tune the model weights.
+    zh: >-
+      我负责炉况监测系统的建模、操作界面设计和现场部署。针对高炉各环节的时滞，我先将生产数据按时间对齐，再用差分进化算法确定三个子模型的权重，计算炉况稳定性综合评分。
+  result:
+    en: >-
+      At Xichang’s No. 2 furnace, the system’s daily stability ratings matched the plant’s productivity-based assessment on 258 of 271 test days (95.2%).
+    zh: >-
+      西昌 2 号高炉共测试 271 天，其中 258 天的模型评价与按高炉利用系数判定的炉况一致，吻合度为 95.2%。
+  figure: /assets/images/industry/pangang
+  alt:
+    en: Weekly stability scores and measured furnace productivity at Xichang No. 2 both fell in March and recovered in April 2023.
+    zh: 西昌 2 号高炉的稳定性评分和利用系数周均值在 2023 年 3 月同步下降，4 月回升。
+
+- id: xinyu
+  title:
+    en: Balancing furnace stability and coke use
+    zh: 高炉操作优化与焦耗控制
+  partner:
+    en: Xinyu Iron & Steel Group
+    zh: 新余钢铁集团
+  years: 2023–2025
+  work:
+    en: >-
+      I used LSTM networks to forecast furnace conditions and built an NSGA-II optimizer to compare combinations of blast temperature, oxygen flow and other settings.
+    zh: >-
+      我用 LSTM 网络预测高炉关键过程指标，并基于 NSGA-II 开发了操作优化模块，供操作人员比较不同风温、富氧流量等参数组合下的炉况稳定性和焦比。
+  result:
+    en: >-
+      In one offline test, a setting with a stability score of 89.03 required an estimated 10 kg less coke per tonne of iron than the highest-scoring option (89.13).
+    zh: >-
+      在一次离线测试中，与稳定性评分最高的方案（89.13 分）相比，另一组方案的预测评分为 89.03 分，预计每吨铁可少用约 10 公斤焦炭。
+  figure: /assets/images/industry/xinyu
+  alt:
+    en: NSGA-II trade-off curve. Two settings give predicted coke rates of 292 and 302 kg per tonne of iron at stability scores of 89.03 and 89.13.
+    zh: NSGA-II 得到的帕累托前沿。评分为 89.03 和 89.13 的两组方案，预计吨铁焦耗分别为 292 和 302 公斤。

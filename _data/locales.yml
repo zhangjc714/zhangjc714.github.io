@@ -1,0 +1,67 @@
+en:
+  html_lang: en
+  language: English
+  alternate: zh
+  routes:
+    home: /
+    publications: /publications.html
+    pangang: /pangang.html
+    xinyu: /xinyu.html
+  descriptions:
+    home: Jingchuan Zhang at Northeastern University, Shenyang. Research in industrial process modeling and optimization.
+    publications: Publications by Jingchuan Zhang on industrial quality prediction, fault diagnosis, and multiobjective evolutionary optimization.
+  home: Home
+  publications: Publications
+  menu: Menu
+  navigation: Main navigation
+  about: About Me
+  education: Education
+  awards: Honors & Awards
+  selected_publications: Selected Publications
+  industry: Industry Collaborations
+  project_details: Project details
+  view_all: view all
+  all_publications: All publications
+  years: Publications by year
+  paper: Paper
+  code: Code
+  online_first: published online
+  equal_contribution: Equal contribution
+  corresponding_author: Corresponding author
+  best_student_paper: Best Student Paper Award
+  last_updated: "Last updated:"
+  update_date_format: "%b %Y"
+
+zh:
+  html_lang: zh-CN
+  language: 中文
+  alternate: en
+  routes:
+    home: /zh.html
+    publications: /publications-zh.html
+    pangang: /pangang-zh.html
+    xinyu: /xinyu-zh.html
+  descriptions:
+    home: 张敬川，东北大学，研究工业过程建模与优化。
+    publications: 张敬川的论文列表，涵盖工业过程质量预测、故障诊断与多目标进化优化。
+  home: 首页
+  publications: 学术论文
+  menu: 菜单
+  navigation: 主导航
+  about: 关于我
+  education: 教育经历
+  awards: 荣誉与奖励
+  selected_publications: 精选论文
+  industry: 产学合作
+  project_details: 项目详情
+  view_all: 查看全部
+  all_publications: 全部论文
+  years: 按年份浏览论文
+  paper: 论文
+  code: 代码
+  online_first: 在线发表
+  equal_contribution: 共同第一作者
+  corresponding_author: 通讯作者
+  best_student_paper: 最佳学生论文奖
+  last_updated: 更新于
+  update_date_format: "%Y-%m"

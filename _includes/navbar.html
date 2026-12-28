@@ -1,0 +1,25 @@
+<nav class="navbar navbar-expand-md navbar-light fixed-top mb-5 shadow-sm" aria-label="{{ locale.navigation }}">
+    <div class="container-lg">
+        <a class="navbar-brand" href="{{ locale.routes.home | relative_url }}"><strong>{{ profile.name[page.lang] | escape }}</strong></a>
+        <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="{{ locale.menu }}">
+            <i class="fas fa-map" aria-hidden="true"></i> {{ locale.menu }}
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item{% if page.section == 'home' %} active{% endif %}">
+                    <a class="nav-link" href="{{ locale.routes.home | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{{ locale.home }}</a>
+                </li>
+                <li class="nav-item{% if page.section == 'publications' %} active{% endif %}">
+                    <a class="nav-link" href="{{ locale.routes.publications | relative_url }}"{% if page.section == 'publications' %} aria-current="page"{% endif %}>{{ locale.publications }}</a>
+                </li>
+                <li class="nav-item{% if page.section == 'industry' %} active{% endif %}">
+                    <a class="nav-link" href="{{ locale.routes.home | relative_url }}#industry">{{ locale.industry }}</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ other_route | relative_url }}" hreflang="{{ other_locale.html_lang }}" lang="{{ other_locale.html_lang }}">{{ other_locale.language }}</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

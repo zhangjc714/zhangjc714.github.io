@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+{% assign locale = site.data.locales[page.lang] %}
+{% assign profile = site.data.profile %}
+{% assign other_locale = site.data.locales[locale.alternate] %}
+{% assign route_key = page.project | default: page.section %}
+{% assign other_route = other_locale.routes[route_key] %}
+{% if page.project %}
+    {% assign project = site.data.industry | where: "id", page.project | first %}
+    {% assign page_title = project.title[page.lang] %}
+{% endif %}
+<html lang="{{ locale.html_lang }}">
+<!-- Template: https://github.com/luost26/academic-homepage -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="{{ page.intro | default: locale.descriptions[page.section] | escape }}">
+    <title>{{ page_title | default: locale[page.section] | escape }} - {{ profile.name[page.lang] | escape }}</title>
+    <link rel="canonical" href="{{ locale.routes[route_key] | absolute_url }}">
+    <link rel="alternate" hreflang="{{ other_locale.html_lang }}" href="{{ other_route | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/vendor/bootstrap/bootstrap.min.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/vendor/fontawesome/css/all.min.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/vendor/fonts/fonts.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/global.css' | relative_url }}">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100"{% if page.section == 'publications' %} data-spy="scroll" data-target="#navbar-year" data-offset="100"{% endif %}>
+    {% include navbar.html %}
+    <main class="flex-grow-1 flex-shrink-0 container-lg">
+        {{ content }}
+    </main>
+    {% include footer.html %}
+
+    <script src="{{ '/assets/vendor/jquery/jquery.min.js' | relative_url }}"></script>
+    <script src="{{ '/assets/vendor/jquery-lazy/jquery.lazy.min.js' | relative_url }}"></script>
+    <script src="{{ '/assets/vendor/bootstrap/bootstrap.bundle.min.js' | relative_url }}"></script>
+    <script src="{{ '/assets/vendor/masonry/masonry.pkgd.min.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/common.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/bubble_visual_hash.js' | relative_url }}"></script>
+</body>
+</html>
