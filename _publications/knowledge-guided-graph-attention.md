@@ -8,4 +8,8 @@ year: 2026
 online_first: true
 url_external: https://doi.org/10.1002/srin.70863
 code: https://github.com/WeizhiZhang051029/GAD-Net
+cover: /assets/images/publications/knowledge-guided-graph-attention.webp
+cover_alt:
+  en: "Fig. 7. Overall framework of GAD-Net"
+  zh: "图 7：GAD-Net 整体框架"
 ---

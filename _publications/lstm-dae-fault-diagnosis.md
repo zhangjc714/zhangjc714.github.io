@@ -10,4 +10,9 @@ venue:
 year: 2021
 issue: "48(2): 108–116"
 url_external: https://doi.org/10.13543/j.bhxbzr.2021.02.014
+code: https://github.com/zhangjc714/TE
+cover: /assets/images/publications/lstm-dae-fault-diagnosis.webp
+cover_alt:
+  en: "Fig. 2. LSTM-DAE fault diagnosis model"
+  zh: "图 2：LSTM-DAE 故障诊断模型"
 ---

@@ -22,7 +22,7 @@
     <link rel="stylesheet" href="{{ '/assets/vendor/fonts/fonts.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/global.css' | relative_url }}">
 </head>
-<body class="bg-light d-flex flex-column min-vh-100"{% if page.section == 'publications' %} data-spy="scroll" data-target="#navbar-year" data-offset="100"{% endif %}>
+<body id="top" class="bg-light d-flex flex-column min-vh-100"{% if page.section == 'publications' %} data-spy="scroll" data-target="#navbar-year" data-offset="100"{% endif %}>
     {% include navbar.html %}
     <main class="flex-grow-1 flex-shrink-0 container-lg">
         {{ content }}

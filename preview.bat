@@ -9,10 +9,10 @@ set "PREVIEW_RUNTIME=%LOCALAPPDATA%\zhangjc714-preview"
 if exist "%PREVIEW_RUNTIME%\ruby\bin\ruby.exe" (
     set "GEM_HOME=%PREVIEW_RUNTIME%"
     set "GEM_PATH=%PREVIEW_RUNTIME%"
-    "%PREVIEW_RUNTIME%\ruby\bin\ruby.exe" -EUTF-8 _scripts\preview.rb
+    "%PREVIEW_RUNTIME%\ruby\bin\ruby.exe" -EUTF-8 _scripts\preview.rb %*
 ) else (
     set "PREVIEW_RUNTIME="
-    call bundle exec ruby -EUTF-8 _scripts\preview.rb
+    call bundle exec ruby -EUTF-8 _scripts\preview.rb %*
 )
 if errorlevel 1 (
     echo 预览启动失败。请查看上面的错误信息和 README.md 中的本地预览说明。

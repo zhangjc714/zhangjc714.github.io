@@ -1,16 +1,8 @@
-<footer class="footer flex-shrink-0 border-top py-2 mt-5 bg-white small">
-    <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <div class="row my-3">
-            <div class="col-6">
-                <div class="text-muted">
-                    <i>{{ locale.last_updated }} {{ "now" | date: locale.update_date_format }}</i>
-                </div>
-            </div>
-            <div class="col-6">
-                <div class="text-right text-muted">
-                    <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener"><i class="fas fa-pencil-ruler" aria-hidden="true"></i> academic-homepage</a>
-                </div>
-            </div>
+<footer class="site-footer flex-shrink-0 bg-white">
+    <div class="container-lg">
+        <div class="site-footer-content">
+            <span>© {{ "now" | date: "%Y" }} {{ profile.name[page.lang] | escape }} · {{ profile.institution[page.lang] | escape }}</span>
+            <a href="#top">{{ locale.back_to_top }}</a>
         </div>
     </div>
 </footer>

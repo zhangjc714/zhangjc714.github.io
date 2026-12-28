@@ -21,6 +21,7 @@ en:
   industry: Industry Collaborations
   project_details: Project details
   view_all: view all
+  view_figure: Open figure
   all_publications: All publications
   years: Publications by year
   paper: Paper
@@ -29,8 +30,7 @@ en:
   equal_contribution: Equal contribution
   corresponding_author: Corresponding author
   best_student_paper: Best Student Paper Award
-  last_updated: "Last updated:"
-  update_date_format: "%b %Y"
+  back_to_top: Back to top
 
 zh:
   html_lang: zh-CN
@@ -55,6 +55,7 @@ zh:
   industry: 产学合作
   project_details: 项目详情
   view_all: 查看全部
+  view_figure: 打开论文配图
   all_publications: 全部论文
   years: 按年份浏览论文
   paper: 论文
@@ -63,5 +64,4 @@ zh:
   equal_contribution: 共同第一作者
   corresponding_author: 通讯作者
   best_student_paper: 最佳学生论文奖
-  last_updated: 更新于
-  update_date_format: "%Y-%m"
+  back_to_top: 返回顶部
