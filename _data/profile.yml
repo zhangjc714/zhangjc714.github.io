@@ -26,7 +26,7 @@ links:
 
 short_bio:
   en: >-
-    <p>I am <strong>Jingchuan Zhang</strong>, a Ph.D. candidate in Control Science and Engineering at <a href="https://www.neu.edu.cn/">Northeastern University</a>, China. My research interests encompass <strong>Industrial Process Modeling and Uncertainty Quantification</strong>, <strong>Process Monitoring and Physics-Informed Data-Driven Modeling</strong>, and <strong>Multiobjective Optimization and Adaptive Decision Support</strong> for industrial processes, with a particular emphasis on steel manufacturing.</p>
+    <p>I am <strong>Jingchuan Zhang</strong>, a Ph.D. student in Control Science and Engineering at <a href="https://www.neu.edu.cn/">Northeastern University</a>, China. My research interests encompass <strong>Industrial Process Modeling and Uncertainty Quantification</strong>, <strong>Process Monitoring and Physics-Informed Data-Driven Modeling</strong>, and <strong>Multiobjective Optimization and Adaptive Decision Support</strong> for industrial processes, with a particular emphasis on steel manufacturing.</p>
     <p>To date, I have published <a href="/publications.html"><strong>14 research papers</strong></a> in academic journals, including <em>IEEE Transactions on Evolutionary Computation</em>, <em>IEEE Transactions on Instrumentation and Measurement</em>, <em>IEEE Transactions on Emerging Topics in Computational Intelligence</em>, <em>Expert Systems with Applications</em>, and <em>Swarm and Evolutionary Computation</em>, among others. I received the “<strong>Best Student Paper Award</strong>” at <a href="https://www.ic-docs.org/docs2024">DOCS 2024</a> and the “<strong>First Prize</strong>” in the <a href="https://www.ise.neu.edu.cn/2024/0411/c157a245517/page.htm">Liaoning Artificial Intelligence Application Competition</a>.</p>
     <p>Beyond academic research, I have served as a key research member in projects supported by the National Key Research and Development Program of China and the National Natural Science Foundation of China (General Program). I have also been a core member of industrial collaborative projects with <a href="/industry.html#pangang">Pangang Group Co., Ltd.</a> and <a href="/industry.html#xinyu">Xinyu Iron &amp; Steel Group Co., Ltd.</a> My research results deployed in industrial blast furnace operations contributed to a <strong>14% increase in annual average blast furnace productivity</strong>. I have also been granted <a href="/publications/cn119204854b.html"><strong>one Chinese invention patent</strong></a>.</p>
     <p>I serve as a reviewer for <em>Expert Systems with Applications</em> and actively engage in undergraduate research mentorship. I advised an undergraduate team that received the “<strong>Finalist Award</strong>” in the <a href="https://www.contest.comap.org/undergraduate/contests/mcm/contests/2023/results/">2023 Mathematical Contest in Modeling (MCM/ICM)</a>. I have also mentored undergraduate students in conducting research and publishing several papers as the corresponding author in academic journals such as <em>Expert Systems with Applications</em> and <em>Steel Research International</em>.</p>
@@ -60,32 +60,47 @@ education:
 
 awards:
   - name:
-      en: Second Prize, 6th Liaoning Artificial Intelligence Application Competition
-      zh: 第六届辽宁省人工智能应用大赛二等奖
+      en: Second Prize
+      zh: 二等奖
+    event:
+      en: 6th Liaoning Artificial Intelligence Application Competition
+      zh: 第六届辽宁省人工智能应用大赛
     date:
       en: Apr. 2026
       zh: 2026.04
   - name:
-      en: Best Student Paper Award, DOCS 2024
-      zh: DOCS 2024 最佳学生论文奖
+      en: Best Student Paper Award
+      zh: 最佳学生论文奖
+    event:
+      en: 6th International Conference on Data-Driven Optimization of Complex Systems (DOCS 2024)
+      zh: 第六届复杂系统数据驱动优化国际会议（DOCS 2024）
     date:
       en: Aug. 2024
       zh: 2024.08
   - name:
-      en: First Prize, 5th Liaoning Artificial Intelligence Application Competition
-      zh: 第五届辽宁省人工智能应用大赛一等奖
+      en: First Prize
+      zh: 一等奖
+    event:
+      en: 5th Liaoning Artificial Intelligence Application Competition
+      zh: 第五届辽宁省人工智能应用大赛
     date:
       en: Apr. 2024
       zh: 2024.04
   - name:
-      en: Third Prize, 4th Liaoning Artificial Intelligence Application Competition
-      zh: 第四届辽宁省人工智能应用大赛三等奖
+      en: Third Prize
+      zh: 三等奖
+    event:
+      en: 4th Liaoning Artificial Intelligence Application Competition
+      zh: 第四届辽宁省人工智能应用大赛
     date:
       en: Apr. 2023
       zh: 2023.04
   - name:
-      en: MCM/ICM Finalist (undergraduate team advisor)
-      zh: 指导本科生团队获 MCM/ICM 特等奖提名（Finalist）
+      en: Finalist
+      zh: 特等奖提名（Finalist）
+    event:
+      en: MCM/ICM · Undergraduate team advisor
+      zh: MCM/ICM · 本科生团队顾问
     # COMAP announced the 2023 results in May.
     date:
       en: May 2023

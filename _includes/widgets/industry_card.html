@@ -1,17 +1,19 @@
 <section id="industry" class="bg-white shadow-sm rounded-xl" style="scroll-margin-top: 5rem;" aria-labelledby="industry-heading">
-    <h2 id="industry-heading" class="h6 d-flex flex-wrap justify-content-between align-items-center border-bottom border-gray p-3 mb-0">
-        <span><i class="fas fa-industry" aria-hidden="true"></i> {{ locale.industry }}</span>
-        <a class="small font-weight-bold ml-auto no-break" href="{{ locale.routes.industry | relative_url }}">{{ locale.all_projects }} <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>
+    <h2 id="industry-heading" class="h6 home-section-heading d-flex flex-wrap align-items-center border-bottom border-gray p-3 mb-0">
+        <span class="home-section-title"><img src="{{ '/assets/images/icons/working-factory.png' | relative_url }}" alt="" width="16" height="16"> {{ locale.industry }}</span>
+        <a class="ml-auto no-break" href="{{ locale.routes.industry | relative_url }}">{{ locale.all_projects }} <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>
     </h2>
     <div class="home-projects">
         {% for project in site.data.industry %}
         {% assign item = project[page.lang] %}
         {% assign project_url = locale.routes.industry | relative_url | append: '#' | append: project.id %}
         <article class="p-3">
-            <h3 class="h5 mb-1 font-weight-normal"><a class="text-reset" href="{{ project_url }}">{{ item.title | escape }}</a></h3>
-            <p class="small mb-2"><i>{{ item.partner | escape }}</i> &middot; <span class="no-break">{{ item.period }}</span></p>
+            <header>
+                <h3 class="h5 mb-1 font-weight-normal"><a class="text-reset" href="{{ project_url }}">{{ item.title | escape }}</a></h3>
+                <p class="small mb-2"><i>{{ item.partner | escape }}</i> &middot; <span class="no-break">{{ item.period }}</span></p>
+            </header>
             <a class="home-project-image d-block mb-2" href="{{ project_url }}" aria-label="{{ item.title | escape }}">
-                <img class="img-fluid" src="{{ '/assets/images/industry/' | relative_url }}{{ project.id }}-{{ page.lang }}.svg" width="330" height="188" alt="{{ item.alt | escape }}">
+                <img class="img-fluid" src="{{ '/assets/images/industry/' | relative_url }}{{ project.id }}-{{ page.lang }}.svg" width="384" height="219" alt="{{ item.alt | escape }}">
             </a>
             <p class="small mb-1">{{ item.summary | escape }}</p>
             <a class="small" href="{{ project_url }}" aria-label="{{ locale.project_details }} · {{ item.partner | escape }}">{{ locale.project_details }} <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>

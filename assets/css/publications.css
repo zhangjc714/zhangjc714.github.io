@@ -28,10 +28,6 @@
     border-top: 1px solid var(--line);
 }
 
-#selected-publications > h2 {
-    gap: .5rem;
-}
-
 .publication-thumbnail {
     overflow: hidden;
     padding: .3rem;

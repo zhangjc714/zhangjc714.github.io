@@ -21,7 +21,7 @@ body {
     border-top: 1px solid #dce1e6;
 }
 
-.site-footer a {
+.site-footer-content > a {
     display: inline-flex;
     align-items: center;
     min-height: 2.75rem;
@@ -279,12 +279,13 @@ div.lazy {
 
 .home-about {
     grid-area: about;
-    align-self: start;
 }
 
 .home-experience {
     grid-area: experience;
-    align-self: stretch;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    row-gap: inherit;
 }
 
 .home-layout > #industry {
@@ -295,8 +296,88 @@ div.lazy {
     grid-area: publications;
 }
 
-.home-layout #industry-heading {
-    gap: .25rem .5rem;
+.home-section-heading {
+    gap: 0.375rem 0.75rem;
+}
+
+.home-section-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.home-section-title img {
+    flex: none;
+    width: 1em;
+    height: 1em;
+}
+
+.education-timeline {
+    --logo-size: 2.25rem;
+    --entry-gap: 1rem;
+    container-type: inline-size;
+    display: grid;
+    gap: var(--entry-gap);
+}
+
+.education-entry {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--logo-size) minmax(0, 1fr);
+    gap: 0.75rem;
+}
+
+.education-entry:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: calc(var(--logo-size) / 2);
+    top: calc(var(--logo-size) + 0.25rem);
+    bottom: calc(0.25rem - var(--entry-gap));
+    width: 1px;
+    background: #c4d0db;
+}
+
+.education-logo {
+    width: var(--logo-size);
+    height: var(--logo-size);
+    object-fit: cover;
+    object-position: left;
+}
+
+.experience-entry-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.125rem 0.75rem;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+}
+
+.experience-date {
+    color: #506174;
+    font-size: 0.8125rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.experience-entry-detail {
+    margin-top: 0.125rem;
+    color: #506174;
+    font-size: 0.875rem;
+    line-height: 1.45;
+}
+
+@container (max-width: 21.75rem) {
+    .education-entry .experience-entry-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.home-awards {
+    display: grid;
+    gap: 0.75rem;
 }
 
 .home-projects > article + article {
@@ -304,8 +385,16 @@ div.lazy {
 }
 
 .home-project-image {
-    max-width: 16rem;
+    width: 100%;
+    max-width: 24rem;
     margin-inline: auto;
+}
+
+.home-project-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 384 / 219;
+    object-fit: contain;
 }
 
 .profile-card {
@@ -316,6 +405,7 @@ div.lazy {
 }
 
 .profile-portrait {
+    align-self: center;
     width: min(9.5rem, 100%);
     aspect-ratio: 1;
     object-fit: cover;
@@ -361,22 +451,12 @@ div.lazy {
 
 @media (min-width: 768px) {
     .home-layout {
-        grid-template-columns: minmax(14rem, 27%) minmax(0, 1fr);
+        grid-template-columns: 15.5rem minmax(0, 1fr);
         grid-template-areas:
             "profile about"
             "profile experience"
             "profile industry"
             "profile publications";
-    }
-
-    .home-projects {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .home-projects > article + article {
-        border-block-start: 0;
-        border-inline-start: 1px solid #dee2e6;
     }
 
     .profile-card {
@@ -393,21 +473,45 @@ div.lazy {
         max-width: 90rem;
     }
 
+    .home-projects {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-projects > article {
+        display: grid;
+        grid-row: span 4;
+        grid-template-rows: subgrid;
+    }
+
+    .home-projects > article + article {
+        border-block-start: 0;
+        box-shadow: inset 1px 0 #dee2e6;
+    }
+
+    .home-layout .publication-item {
+        grid-template-columns: min(28%, 19rem) minmax(0, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
     .home-layout {
-        grid-template-columns: 13.5rem minmax(0, 1.85fr) minmax(0, 1fr);
+        grid-template-columns: 15.5rem minmax(0, 1.75fr) minmax(0, 1fr);
         grid-template-areas:
             "profile about experience"
             "profile industry industry"
             "profile publications publications";
         gap: clamp(1rem, 1.25vw, 1.25rem);
     }
+}
 
-    .home-layout .profile-email {
-        font-size: .8125rem;
+@media (min-width: 1440px) {
+    .home-page .container-lg {
+        max-width: 94rem;
     }
 
-    .home-layout .publication-item {
-        grid-template-columns: min(24%, 14rem) minmax(0, 1fr);
+    .home-layout {
+        grid-template-columns: 15.5rem minmax(0, 1fr) 25.5rem;
     }
 }
 
