@@ -11,7 +11,7 @@
                     <a class="nav-link" href="{{ locale.routes.home | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{{ locale.home }}</a>
                 </li>
                 <li class="nav-item{% if page.section == 'industry' %} active{% endif %}">
-                    <a class="nav-link" href="{{ locale.routes.home | relative_url }}#industry">{{ locale.industry }}</a>
+                    <a class="nav-link" href="{{ locale.routes.industry | relative_url }}"{% if page.section == 'industry' %} aria-current="page"{% endif %}>{{ locale.industry }}</a>
                 </li>
                 <li class="nav-item{% if page.section == 'publications' %} active{% endif %}">
                     <a class="nav-link" href="{{ locale.routes.publications | relative_url }}"{% if page.section == 'publications' %} aria-current="page"{% endif %}>{{ locale.publications }}</a>

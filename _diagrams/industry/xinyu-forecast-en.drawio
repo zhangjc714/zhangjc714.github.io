@@ -1,0 +1,124 @@
+<mxfile host="Electron" type="device">
+  <diagram id="xinyu-forecast-en" name="Hot metal quality forecasts">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" pageWidth="720" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="observations" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16649B;strokeWidth=6;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="64" y="23" as="sourcePoint"/><mxPoint x="143" y="23" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="measured" value="Measured" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=31;fontStyle=1;fontColor=#16649B;" vertex="1" parent="1">
+          <mxGeometry x="152" y="0" width="180" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="forecasts" style="edgeStyle=none;rounded=0;html=0;strokeColor=#AD4C10;strokeWidth=6;endArrow=none;startArrow=none;dashed=1;dashPattern=2 1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="394" y="23" as="sourcePoint"/><mxPoint x="477" y="23" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="predicted" value="Predicted" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=31;fontStyle=1;fontColor=#AD4C10;" vertex="1" parent="1">
+          <mxGeometry x="487" y="0" width="172" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="silicon-heading" value="Silicon content" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Arial;fontSize=31;fontStyle=1;fontColor=#153756;" vertex="1" parent="1">
+          <mxGeometry x="68" y="47" width="620" height="39" as="geometry"/>
+        </mxCell>
+        <mxCell id="silicon-grid-0" style="edgeStyle=none;rounded=0;html=0;strokeColor=#CFDBE5;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="254" as="sourcePoint"/><mxPoint x="695" y="254" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-scale-0" value="0.0" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Arial;fontSize=25;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="0" y="235" width="56" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="silicon-grid-0.5" style="edgeStyle=none;rounded=0;html=0;strokeColor=#CFDBE5;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="177" as="sourcePoint"/><mxPoint x="695" y="177" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-scale-0.5" value="0.5" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Arial;fontSize=25;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="0" y="158" width="56" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="silicon-grid-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#CFDBE5;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="100" as="sourcePoint"/><mxPoint x="695" y="100" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-scale-1" value="1.0" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Arial;fontSize=25;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="0" y="81" width="56" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="silicon-tick-0" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="254" as="sourcePoint"/><mxPoint x="68" y="261" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-tick-4" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="200" y="254" as="sourcePoint"/><mxPoint x="200" y="261" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-tick-9" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="365" y="254" as="sourcePoint"/><mxPoint x="365" y="261" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-tick-14" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="530" y="254" as="sourcePoint"/><mxPoint x="530" y="261" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-tick-19" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="695" y="254" as="sourcePoint"/><mxPoint x="695" y="261" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-measured" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16649B;strokeWidth=5.5;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="222" as="sourcePoint"/><mxPoint x="695" y="145" as="targetPoint"/><Array as="points"><mxPoint x="101" y="177"/><mxPoint x="134" y="171"/><mxPoint x="167" y="166"/><mxPoint x="200" y="232"/><mxPoint x="233" y="254"/><mxPoint x="266" y="248"/><mxPoint x="299" y="248"/><mxPoint x="332" y="166"/><mxPoint x="365" y="100"/><mxPoint x="398" y="194"/><mxPoint x="431" y="183"/><mxPoint x="464" y="183"/><mxPoint x="497" y="111"/><mxPoint x="530" y="145"/><mxPoint x="563" y="149"/><mxPoint x="596" y="171"/><mxPoint x="629" y="139"/><mxPoint x="662" y="194"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="silicon-predicted" style="edgeStyle=none;rounded=0;html=0;strokeColor=#AD4C10;strokeWidth=5.5;endArrow=none;startArrow=none;dashed=1;dashPattern=2 1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="212" as="sourcePoint"/><mxPoint x="695" y="148" as="targetPoint"/><Array as="points"><mxPoint x="101" y="166"/><mxPoint x="134" y="155"/><mxPoint x="167" y="155"/><mxPoint x="200" y="226"/><mxPoint x="233" y="237"/><mxPoint x="266" y="243"/><mxPoint x="299" y="243"/><mxPoint x="332" y="166"/><mxPoint x="365" y="108"/><mxPoint x="398" y="174"/><mxPoint x="431" y="174"/><mxPoint x="464" y="175"/><mxPoint x="497" y="117"/><mxPoint x="530" y="146"/><mxPoint x="563" y="151"/><mxPoint x="596" y="125"/><mxPoint x="629" y="140"/><mxPoint x="662" y="183"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="temperature-heading" value="Temperature index" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Arial;fontSize=31;fontStyle=1;fontColor=#153756;" vertex="1" parent="1">
+          <mxGeometry x="68" y="270" width="620" height="39" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-grid-0" style="edgeStyle=none;rounded=0;html=0;strokeColor=#CFDBE5;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="477" as="sourcePoint"/><mxPoint x="695" y="477" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="temperature-scale-0" value="0.0" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Arial;fontSize=25;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="0" y="458" width="56" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-grid-0.5" style="edgeStyle=none;rounded=0;html=0;strokeColor=#CFDBE5;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="400" as="sourcePoint"/><mxPoint x="695" y="400" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="temperature-scale-0.5" value="0.5" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Arial;fontSize=25;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="0" y="381" width="56" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-grid-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#CFDBE5;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="323" as="sourcePoint"/><mxPoint x="695" y="323" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="temperature-scale-1" value="1.0" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Arial;fontSize=25;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="0" y="304" width="56" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-tick-0" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="477" as="sourcePoint"/><mxPoint x="68" y="484" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="sample-0" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=27;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="43" y="488" width="50" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-tick-4" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="200" y="477" as="sourcePoint"/><mxPoint x="200" y="484" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="sample-4" value="5" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=27;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="175" y="488" width="50" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-tick-9" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="365" y="477" as="sourcePoint"/><mxPoint x="365" y="484" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="sample-9" value="10" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=27;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="340" y="488" width="50" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-tick-14" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="530" y="477" as="sourcePoint"/><mxPoint x="530" y="484" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="sample-14" value="15" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=27;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="505" y="488" width="50" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-tick-19" style="edgeStyle=none;rounded=0;html=0;strokeColor=#25455F;strokeWidth=2;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="695" y="477" as="sourcePoint"/><mxPoint x="695" y="484" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="sample-19" value="20" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=27;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="670" y="488" width="50" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="temperature-measured" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16649B;strokeWidth=5.5;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="360" as="sourcePoint"/><mxPoint x="695" y="369" as="targetPoint"/><Array as="points"><mxPoint x="101" y="391"/><mxPoint x="134" y="357"/><mxPoint x="167" y="392"/><mxPoint x="200" y="355"/><mxPoint x="233" y="378"/><mxPoint x="266" y="405"/><mxPoint x="299" y="372"/><mxPoint x="332" y="445"/><mxPoint x="365" y="477"/><mxPoint x="398" y="402"/><mxPoint x="431" y="326"/><mxPoint x="464" y="326"/><mxPoint x="497" y="395"/><mxPoint x="530" y="341"/><mxPoint x="563" y="449"/><mxPoint x="596" y="422"/><mxPoint x="629" y="392"/><mxPoint x="662" y="331"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="temperature-predicted" style="edgeStyle=none;rounded=0;html=0;strokeColor=#AD4C10;strokeWidth=5.5;endArrow=none;startArrow=none;dashed=1;dashPattern=2 1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="68" y="362" as="sourcePoint"/><mxPoint x="695" y="371" as="targetPoint"/><Array as="points"><mxPoint x="101" y="386"/><mxPoint x="134" y="368"/><mxPoint x="167" y="394"/><mxPoint x="200" y="360"/><mxPoint x="233" y="385"/><mxPoint x="266" y="400"/><mxPoint x="299" y="377"/><mxPoint x="332" y="445"/><mxPoint x="365" y="474"/><mxPoint x="398" y="323"/><mxPoint x="431" y="338"/><mxPoint x="464" y="338"/><mxPoint x="497" y="394"/><mxPoint x="530" y="354"/><mxPoint x="563" y="448"/><mxPoint x="596" y="326"/><mxPoint x="629" y="388"/><mxPoint x="662" y="340"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="x-axis" value="Test sample" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Arial;fontSize=29;fontStyle=1;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="98" y="530" width="570" height="42" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

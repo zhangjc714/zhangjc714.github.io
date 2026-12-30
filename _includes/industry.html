@@ -1,0 +1,85 @@
+{% assign locale = site.data.locales[page.lang] %}
+{% assign image_dir = '/assets/images/industry/' | relative_url %}
+<h1 class="h2 pt-2 mb-4">{{ locale.industry }}</h1>
+<div class="row">
+    <div class="col-lg-3 order-lg-2">
+        <nav id="navbar-project" class="nav nav-pills flex-lg-column sticky-top mb-3" aria-label="{{ locale.all_projects }}">
+            {% for project in site.data.industry %}
+            <a class="nav-link" href="#{{ project.id }}">{{ project[page.lang].partner | escape }}</a>
+            {% endfor %}
+        </nav>
+    </div>
+    <div class="col-lg-9 order-lg-1">
+        {% for project in site.data.industry %}
+        {% assign item = project[page.lang] %}
+        {% assign diagram = image_dir | append: project.id | append: '-' | append: page.lang | append: '.svg' %}
+        <article id="{{ project.id }}" class="industry-project bg-white shadow-sm rounded-xl p-3 p-md-4" aria-labelledby="{{ project.id }}-title">
+            <header>
+                <h2 id="{{ project.id }}-title" class="h3 mb-2">{{ item.title | escape }}</h2>
+                <p class="project-meta"><strong>{{ item.partner | escape }}</strong> <span>{{ item.period }}</span></p>
+                <div class="project-role">
+                    <h3 class="h6 mb-1">{{ locale.my_role }}</h3>
+                    <p class="mb-0">{{ item.role | escape }}</p>
+                </div>
+            </header>
+
+            <section>
+                <h3 class="h5">{{ item.approach | escape }}</h3>
+                <p>{{ item.intro | escape }}</p>
+                <a class="project-diagram" href="{{ diagram }}">
+                    <img class="img-fluid" src="{{ diagram }}" width="723" height="412" alt="{{ item.alt | escape }}">
+                </a>
+                <div class="project-methods{% if item.methods.size == 3 %} three-columns{% endif %}">
+                    {% for method in item.methods %}
+                    <div>
+                        <h4 class="h6">{{ method.title | escape }}</h4>
+                        <p class="mb-0">{{ method.text | escape }}</p>
+                    </div>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section>
+                <h3 class="h5">{{ locale.project_results }}</h3>
+                {% for result in item.results %}
+                <div class="project-result{% if result.chart %} with-chart{% endif %}{% if result.companion_chart %} paired-charts{% endif %}">
+                    <div>
+                        <h4 class="h6">{{ result.title | escape }}</h4>
+                        {{ result.text | markdownify }}
+                    </div>
+                    {% if result.chart %}
+                    {% assign chart = image_dir | append: result.chart | append: '-' | append: page.lang | append: '.svg' %}
+                    <figure class="mb-0 text-center">
+                        <a href="{{ chart }}"><img class="img-fluid" width="330" src="{{ chart }}" alt="{{ result.alt | escape }}"></a>
+                        {% if result.companion_chart %}
+                        {% assign companion = image_dir | append: result.companion_chart | append: '-' | append: page.lang | append: '.svg' %}
+                        <a href="{{ companion }}"><img class="img-fluid" width="330" src="{{ companion }}" alt="{{ result.companion_alt | escape }}"></a>
+                        {% endif %}
+                        {% if result.caption %}<figcaption class="small text-muted mt-2">{{ result.caption | escape }}</figcaption>{% endif %}
+                    </figure>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </section>
+
+            {% if item.visits %}
+            <section>
+                <h3 class="h5">{{ locale.site_visits }}</h3>
+                <p>{{ item.site_work | escape }}</p>
+                <ol class="project-visits list-unstyled mb-0">
+                    {% for visit in item.visits %}
+                    <li>
+                        <span>{{ visit.period }}</span>
+                        <div>
+                            <h4 class="h6">{{ visit.title | escape }}</h4>
+                            <p class="mb-0">{{ visit.text | escape }}</p>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ol>
+            </section>
+            {% endif %}
+        </article>
+        {% endfor %}
+    </div>
+</div>

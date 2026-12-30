@@ -5,11 +5,11 @@ en:
   routes:
     home: /
     publications: /publications.html
-    pangang: /pangang.html
-    xinyu: /xinyu.html
+    industry: /industry.html
   descriptions:
     home: Jingchuan Zhang at Northeastern University, Shenyang. Research in industrial process modeling and optimization.
     publications: Publications by Jingchuan Zhang on industrial quality prediction, fault diagnosis, and multiobjective evolutionary optimization.
+    industry: Jingchuan Zhang’s work with Pangang and Xinyu on blast furnace stability assessment, hot metal quality forecasting and operation optimization.
   home: Home
   publications: Publications
   menu: Menu
@@ -19,6 +19,10 @@ en:
   awards: Honors & Awards
   selected_publications: Selected Publications
   industry: Industry Collaborations
+  all_projects: All projects
+  my_role: My role
+  project_results: Results and applications
+  site_visits: On site in Panzhihua and Xichang
   project_details: Project details
   view_all: view all
   view_figure: Open figure
@@ -46,11 +50,11 @@ zh:
   routes:
     home: /zh.html
     publications: /publications-zh.html
-    pangang: /pangang-zh.html
-    xinyu: /xinyu-zh.html
+    industry: /industry-zh.html
   descriptions:
     home: 张敬川，东北大学，研究工业过程建模与优化。
     publications: 张敬川的论文列表，涵盖工业过程质量预测、故障诊断与多目标进化优化。
+    industry: 张敬川在攀钢和新钢参与的高炉炉况稳定性评价、铁水质量预测与操作优化项目。
   home: 首页
   publications: 学术论文
   menu: 菜单
@@ -60,6 +64,10 @@ zh:
   awards: 荣誉与奖励
   selected_publications: 精选论文
   industry: 产学合作
+  all_projects: 全部项目
+  my_role: 我的职责
+  project_results: 验证结果与应用
+  site_visits: 攀枝花与西昌现场交流
   project_details: 项目详情
   view_all: 查看全部
   view_figure: 打开论文配图

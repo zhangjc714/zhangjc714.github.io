@@ -1,45 +1,192 @@
 - id: pangang
-  title:
-    en: Monitoring blast furnace stability
-    zh: 高炉炉况稳定性监测
-  partner:
-    en: Pangang Group
-    zh: 攀钢集团
-  years: 2020–2024
-  work:
-    en: >-
-      I built and deployed a monitoring system that combines three models into one furnace stability score. I aligned sensor readings to account for process delays and used differential evolution to tune the model weights.
-    zh: >-
-      我负责炉况监测系统的建模、操作界面设计和现场部署。针对高炉各环节的时滞，我先将生产数据按时间对齐，再用差分进化算法确定三个子模型的权重，计算炉况稳定性综合评分。
-  result:
-    en: >-
-      At Xichang’s No. 2 furnace, the system’s daily stability ratings matched the plant’s productivity-based assessment on 258 of 271 test days (95.2%).
-    zh: >-
-      西昌 2 号高炉共测试 271 天，其中 258 天的模型评价与按高炉利用系数判定的炉况一致，吻合度为 95.2%。
-  figure: /assets/images/industry/pangang
-  alt:
-    en: Weekly stability scores and measured furnace productivity at Xichang No. 2 both fell in March and recovered in April 2023.
-    zh: 西昌 2 号高炉的稳定性评分和利用系数周均值在 2023 年 3 月同步下降，4 月回升。
+  en:
+    partner: Pangang Group Co. Ltd.
+    period: Jan. 2020 – Dec. 2024
+    title: Blast furnace stability assessment
+    summary: >-
+      I developed and deployed a model that helps operators track furnace stability. Its assessments matched the plant’s classification on 258 of 271 test days (95.2%).
+    role: >-
+      I developed the stability model, designed the operator interface and deployed the software on site. I also maintained the system and wrote the operating and maintenance manuals.
+    approach: How the stability model works
+    intro: >-
+      Three models assess furnace conditions from individual indicators, groups of related measurements and the full set of process data. The operator display shows the combined score, its history and individual indicator scores.
+    alt: >-
+      The stability assessment model uses random forests, KDE, PCA and LightGBM. The operator display shows the stability score, its history and individual indicator scores.
+    methods:
+      - title: Stability score
+        text: >-
+          I used random forests and LightGBM to assess stability, then optimized the three models’ weights with differential evolution.
+      - title: Score history
+        text: >-
+          Operators compare the score with furnace productivity over time to see when a change began and how long it lasted.
+      - title: Indicator scores
+        text: >-
+          When the score falls, operators can review individual indicators such as furnace top pressure, hot blast temperature and gas utilization.
+    results:
+      - title: Validation against plant assessments
+        text: >-
+          The plant assessed furnace conditions using daily iron output per unit of working volume. The model matched the plant’s classification on **258 of 271 test days (95.2%)**.
+      - title: Reviewing a change in furnace conditions
+        text: >-
+          The stability score and productivity initially fell together. After week 5, the score rose steadily while productivity dipped again in week 8. A single day of low iron output pulled down that week’s average productivity, while most daily stability scores exceeded the previous week’s average. Operators could then check individual readings to see which had recovered.
+        chart: pangang-trend
+        alt: Both series decline, then the stability score rises while productivity dips again in week 8.
+        caption: Weekly means, each scaled to its own range from 0 to 1 over the 12 weeks.
+    site_work: I worked with engineers in Panzhihua and Xichang to validate the model. Three visits to Xichang gave me the opportunity to refine the system with the operators who used it.
+    visits:
+      - period: May–Jun. 2023
+        title: Deployment and testing
+        text: >-
+          I worked with the site team to deploy the updated model, check its output and refine the operator display.
+      - period: Jul. 2023
+        title: Interface review with operators
+        text: >-
+          Operators explained which trends they compare when furnace conditions change. We reviewed the screen layout together to make those readings easier to find.
+      - period: Sep. 2023
+        title: Review with plant engineers
+        text: >-
+          I presented the validation results with the project team and discussed how engineers could use the scores in daily operations. Plant representatives signed off on the model operation reports.
+  zh:
+    partner: 攀钢集团有限公司
+    period: 2020 年 1 月 – 2024 年 12 月
+    title: 高炉炉况稳定性评价
+    summary: >-
+      我开发并在现场部署了高炉稳定性评价模型，帮助操作人员跟踪炉况变化。271 个测试日中，模型与现场的判定有 258 天一致，吻合率为 95.2%。
+    role: >-
+      我负责稳定性评价模型开发、操作界面设计、现场部署和运行维护，并编写了系统操作手册与维护手册。
+    approach: 炉况稳定性评价模型
+    intro: >-
+      三个子模型分别从单项指标、工艺分组和高炉整体三个角度评价炉况。操作人员可以在同一界面查看综合评分、历史趋势和单项得分。
+    alt: >-
+      高炉稳定性评价模型采用随机森林、核密度估计、主成分分析和 LightGBM。现场操作界面展示综合评分、评分趋势和单项得分。
+    methods:
+      - title: 稳定性评分
+        text: >-
+          我采用随机森林、LightGBM 等方法建立子模型，再用差分进化算法优化各子模型的权重，得到炉况稳定性综合评分。
+      - title: 评分趋势
+        text: >-
+          操作人员可以对照评分和高炉利用系数的历史曲线，查看炉况从何时开始变化、波动持续了多久。
+      - title: 单项得分
+        text: >-
+          综合评分下降时，操作人员可以查看炉顶压力、热风温度、煤气利用率等指标的单项得分，确定优先核查的项目。
+    results:
+      - title: 与现场判据对照
+        text: >-
+          现场以高炉利用系数，即单位有效炉容的铁水日产量，作为判断炉况的依据。按日对照模型与现场的判定结果，271 个测试日中有 **258 天**判定一致，**吻合率为 95.2%**。
+      - title: 炉况波动复盘
+        text: >-
+          在一次炉况波动中，稳定性评分和高炉利用系数同步下降。第 5 周后，评分持续回升，利用系数在第 8 周再次回落。当周有一天的铁水产量偏低，拉低了利用系数的周均值，而多数天的稳定性评分高于前一周的平均水平。操作人员可对照单项得分，查看哪些指标正在恢复、哪些仍需关注。
+        chart: pangang-trend
+        alt: 两条曲线同步下降，随后稳定性评分持续回升，高炉利用系数在第 8 周再次回落。
+        caption: 两条曲线分别按各自 12 周内的周均值范围归一化至 0–1。
+    site_work: 我与攀枝花和西昌两地的技术人员共同验证了模型。在三次西昌现场交流中，我还与高炉操作人员面对面讨论了系统的使用需求。
+    visits:
+      - period: 2023 年 5–6 月
+        title: 模型上线与联调
+        text: >-
+          我和现场团队一起部署改进后的模型，核对在线运行结果，完善操作界面。
+      - period: 2023 年 7 月
+        title: 与高炉操作人员讨论界面
+        text: >-
+          操作人员介绍了炉况波动时常用的参考曲线。我们一起讨论了界面布局，让需要对照查看的指标更容易找到。
+      - period: 2023 年 9 月
+        title: 运行结果评审
+        text: >-
+          我和项目组一起向企业技术人员汇报验证结果，讨论如何在日常操作中使用评分。现场代表签字确认了模型运行报告。
 
 - id: xinyu
-  title:
-    en: Balancing furnace stability and coke use
-    zh: 高炉操作优化与焦耗控制
-  partner:
-    en: Xinyu Iron & Steel Group
-    zh: 新余钢铁集团
-  years: 2023–2025
-  work:
-    en: >-
-      I used LSTM networks to forecast furnace conditions and built an NSGA-II optimizer to compare combinations of blast temperature, oxygen flow and other settings.
-    zh: >-
-      我用 LSTM 网络预测高炉关键过程指标，并基于 NSGA-II 开发了操作优化模块，供操作人员比较不同风温、富氧流量等参数组合下的炉况稳定性和焦比。
-  result:
-    en: >-
-      In one offline test, a setting with a stability score of 89.03 required an estimated 10 kg less coke per tonne of iron than the highest-scoring option (89.13).
-    zh: >-
-      在一次离线测试中，与稳定性评分最高的方案（89.13 分）相比，另一组方案的预测评分为 89.03 分，预计每吨铁可少用约 10 公斤焦炭。
-  figure: /assets/images/industry/xinyu
-  alt:
-    en: NSGA-II trade-off curve. Two settings give predicted coke rates of 292 and 302 kg per tonne of iron at stability scores of 89.03 and 89.13.
-    zh: NSGA-II 得到的帕累托前沿。评分为 89.03 和 89.13 的两组方案，预计吨铁焦耗分别为 292 和 302 公斤。
+  en:
+    partner: Xinyu Iron & Steel Group Co., Ltd.
+    period: Jan. 2023 – Dec. 2025
+    title: Blast furnace forecasting and optimization
+    summary: >-
+      I adapted the Pangang model for Xinyu and developed forecasting and optimization tools. In one offline test, two settings differed by 0.10 stability points and about 10 kg of predicted coke use per tonne of iron.
+    role: >-
+      I adapted the blast furnace stability model developed for Pangang to Xinyu’s operating conditions and deployed it on site. I then developed the trend forecasting, static optimization and dynamic optimization modules and designed the operator interface.
+    approach: From furnace assessment to operating decisions
+    intro: >-
+      The system helps operators track furnace conditions, anticipate changes in hot metal quality and compare operating options.
+    alt: >-
+      Four modules provide a stability score, quality forecasts, alternative operating settings and suggested adjustments.
+    methods:
+      - title: Stability assessment
+        text: >-
+          The model provides a baseline score for the current furnace conditions so operators can evaluate proposed changes.
+      - title: Trend forecasting
+        text: >-
+          A long short-term memory (LSTM) network models trends in the furnace score history. An ensemble model predicts hot metal silicon content and temperature.
+      - title: Static optimization
+        text: >-
+          For a fixed raw material mix, the multiobjective algorithm NSGA-II finds alternative furnace settings. Operators compare the predicted stability and coke rate of each option before choosing setpoints.
+      - title: Dynamic optimization
+        text: >-
+          When furnace conditions change, a genetic algorithm searches for adjustments that improve the predicted stability score. The system shows how far each setting would move from its current value.
+    results:
+      - title: Forecasting hot metal quality
+        text: >-
+          On 300 held-out samples, **93.7%** of silicon content predictions and **92.7%** of temperature index predictions fell within 10% of the measured values. The excerpt shows how the forecasts track the dip in silicon content around samples 5–8 and the low point in the temperature index at sample 10.
+        chart: xinyu-forecast
+        alt: >-
+          Measured and predicted silicon content and temperature index for 20 consecutive test samples. Both forecasts follow the main swings, with larger differences at some turning points.
+        caption: >-
+          20 consecutive test samples digitized from the original plots. Each pair of curves shares a 0–1 scale.
+      - title: Comparing settings for the same raw materials
+        text: >-
+          An offline test compared **28 operating options**. The two highlighted options scored 89.13 and 89.03, with predicted coke rates of 302 and 292 kg per tonne of iron. The second option used an estimated **10 kg less coke per tonne** for a **0.10-point** difference in stability.
+        chart: xinyu-tradeoff
+        alt: >-
+          Predicted stability and coke rate for 28 settings. The two highlighted options score 89.13 and 89.03 at 302 and 292 kg of coke per tonne of iron.
+      - title: Dynamic optimization during a disturbance
+        text: >-
+          In a separate offline case, the model predicted that the proposed adjustments would raise the stability score from **85.07 to 88.91** and increase furnace productivity by **2.26%**.
+        chart: xinyu-adjustments
+        alt: The baseline stability score was 85.07. The predicted score after adjustment was 88.91, a 4.51% increase.
+        companion_chart: xinyu-productivity
+        companion_alt: Furnace productivity was 2.745 tonnes per cubic metre per day at baseline and was predicted to rise to 2.807, a 2.26% increase.
+  zh:
+    partner: 新余钢铁集团有限公司
+    period: 2023 年 1 月 – 2025 年 12 月
+    title: 高炉关键指标趋势预测与操作优化
+    summary: >-
+      我将攀钢的稳定性评价模型迁移至新钢，开发趋势预测、静态操作优化和动态操作优化模块。在一次离线对比中，两组方案的预测稳定性评分相差 0.10 分，预计吨铁焦耗相差约 10 千克。
+    role: >-
+      我将攀钢项目开发的高炉稳定性评价模型迁移至新钢，针对新钢的炉况特点完成适配和现场部署。随后，我开发了关键指标趋势预测、静态操作优化和动态操作优化模块，并设计了操作界面。
+    approach: 从炉况评价到操作方案选择
+    intro: >-
+      系统帮助操作人员判断当前炉况、了解铁水质量的变化趋势，并比较不同操作方案的预期效果。
+    alt: >-
+      四个功能模块分别提供稳定性评分、铁水质量趋势、候选操作方案和参数调整建议。
+    methods:
+      - title: 高炉稳定性评价
+        text: >-
+          模型对当前炉况给出稳定性评分，作为比较不同操作方案预期效果的基准。
+      - title: 关键指标趋势预测
+        text: >-
+          用长短期记忆网络（LSTM）对炉况评分序列的变化趋势建模，并用集成学习模型预测铁水硅含量和铁水温度。
+      - title: 静态操作优化
+        text: >-
+          给定原燃料条件后，采用多目标进化算法 NSGA-II 搜索多组操作参数设定值。操作人员可比较各方案的预测稳定性评分和吨铁焦耗，选择合适的设定方案。
+      - title: 动态操作优化
+        text: >-
+          炉况波动时，以提高预测稳定性评分为目标，用遗传算法搜索调整方案。系统将建议值与当前设定值逐项对照，给出各参数的调整方向和幅度。
+    results:
+      - title: 铁水质量预测验证
+        text: >-
+          在 300 个测试样本中，以相对误差不超过 10% 为命中标准，铁水硅含量和铁水温度指数的预测命中率分别为 **93.7%** 和 **92.7%**。图中，预测曲线反映了第 5 至 8 个样本的硅含量低谷，以及第 10 个样本的温度指数低点。
+        chart: xinyu-forecast
+        alt: >-
+          连续 20 个测试样本的铁水硅含量和温度指数实测曲线与预测曲线。两组预测均反映了主要波动，部分转折点存在偏差。
+        caption: 从原始曲线图中读取连续 20 个测试样本重绘。每项指标的实测值与预测值按同一范围归一化至 0–1。
+      - title: 同一原燃料条件下的方案比较
+        text: >-
+          一次离线测试比较了 **28 组操作方案**。图中两个橙色点对应的预测稳定性评分分别为 89.13 分和 89.03 分，预计吨铁焦耗分别为 302 千克和 292 千克。两者评分相差 **0.10 分**，后一方案预计每吨铁少用约 **10 千克焦炭**。
+        chart: xinyu-tradeoff
+        alt: >-
+          28 组操作方案的预测稳定性评分与焦比。两个标出的方案分别为 89.13 分、302 千克每吨铁和 89.03 分、292 千克每吨铁。
+      - title: 炉况波动时的动态操作优化
+        text: >-
+          在另一次离线测试中，模型预计按推荐方案调整后，稳定性评分可由 **85.07 分提高到 88.91 分**，高炉利用系数可提高 **2.26%**。
+        chart: xinyu-adjustments
+        alt: 稳定性评分由优化前的 85.07 分预计提高到 88.91 分，增幅为 4.51%。
+        companion_chart: xinyu-productivity
+        companion_alt: 优化前的高炉利用系数为 2.745 t/(m³·d)，优化后预计为 2.807 t/(m³·d)，增幅为 2.26%。

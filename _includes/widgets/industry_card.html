@@ -1,21 +1,21 @@
 <section id="industry" class="my-3 bg-white shadow-sm rounded-xl" style="scroll-margin-top: 5rem;" aria-labelledby="industry-heading">
-    <h2 id="industry-heading" class="h6 border-bottom border-gray p-3 mb-0">
-        <i class="fas fa-industry" aria-hidden="true"></i> {{ locale.industry }}
+    <h2 id="industry-heading" class="h6 d-flex flex-wrap justify-content-between align-items-center border-bottom border-gray p-3 mb-0">
+        <span><i class="fas fa-industry" aria-hidden="true"></i> {{ locale.industry }}</span>
+        <a class="ml-2 no-break" href="{{ locale.routes.industry | relative_url }}">{{ locale.all_projects }} <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>
     </h2>
     {% for project in site.data.industry %}
-    {% assign project_url = locale.routes[project.id] | relative_url %}
+    {% assign item = project[page.lang] %}
+    {% assign project_url = locale.routes.industry | relative_url | append: '#' | append: project.id %}
     <article class="row no-gutters align-items-center{% unless forloop.last %} border-bottom border-gray{% endunless %}">
         <div class="col-lg-7 order-lg-2 p-3 pl-lg-0 pb-0 pb-lg-3">
-            <h3 class="h5 mb-1 font-weight-normal"><a class="text-reset" href="{{ project_url }}">{{ project.title[page.lang] | escape }}</a></h3>
-            <p class="small mb-2"><i>{{ project.partner[page.lang] | escape }}</i> &middot; {{ project.years }}</p>
-            <p class="small mb-1">{{ project.work[page.lang] | escape }}</p>
-            <p class="small mb-0">{{ project.result[page.lang] | escape }}</p>
-            <a class="small" href="{{ project_url }}" aria-label="{{ locale.project_details }} · {{ project.partner[page.lang] | escape }}">{{ locale.project_details }} <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>
+            <h3 class="h5 mb-1 font-weight-normal"><a class="text-reset" href="{{ project_url }}">{{ item.title | escape }}</a></h3>
+            <p class="small mb-2"><i>{{ item.partner | escape }}</i> &middot; <span class="no-break">{{ item.period }}</span></p>
+            <p class="small mb-1">{{ item.summary | escape }}</p>
+            <a class="small" href="{{ project_url }}" aria-label="{{ locale.project_details }} · {{ item.partner | escape }}">{{ locale.project_details }} <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>
         </div>
         <div class="col-lg-5 order-lg-1 p-3 text-center">
-            {% assign figure = project.figure | append: '-' | append: page.lang | append: '.svg' | relative_url %}
-            <a href="{{ project_url }}" aria-label="{{ project.title[page.lang] | escape }}">
-                <img class="img-fluid" src="{{ figure }}" width="330" height="212" alt="{{ project.alt[page.lang] | escape }}">
+            <a href="{{ project_url }}" aria-label="{{ item.title | escape }}">
+                <img class="img-fluid" src="{{ '/assets/images/industry/' | relative_url }}{{ project.id }}-{{ page.lang }}.svg" width="330" height="188" alt="{{ item.alt | escape }}">
             </a>
         </div>
     </article>

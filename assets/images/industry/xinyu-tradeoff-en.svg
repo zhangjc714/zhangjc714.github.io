@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 212" lang="en" font-family="Arial, Microsoft YaHei, sans-serif" font-size="15" fill="#344450">
+<title>Predicted coke rate and furnace stability for 28 operating settings</title>
+<rect width="330" height="212" fill="white"/>
+<text x="39" y="16" text-anchor="start" fill="#344450" font-weight="bold">Coke rate (kg/t of iron)</text>
+<path d="M40 159H310" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="164" text-anchor="end" fill="#344450">288</text>
+<path d="M40 126.8H310" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="131.8" text-anchor="end" fill="#344450">292</text>
+<path d="M40 94.5H310" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="99.5" text-anchor="end" fill="#344450">296</text>
+<path d="M40 62.3H310" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="67.3" text-anchor="end" fill="#344450">300</text>
+<path d="M40 30H310" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="35" text-anchor="end" fill="#344450">304</text>
+<path d="M73.7 30V159" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73.7" y="178" text-anchor="middle" fill="#344450">88.8</text>
+<path d="M141.3 30V159" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="141.3" y="178" text-anchor="middle" fill="#344450">88.9</text>
+<path d="M208.8 30V159" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208.8" y="178" text-anchor="middle" fill="#344450">89.0</text>
+<path d="M276.2 30V159" fill="none" stroke="#d6dfe5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="276.2" y="178" text-anchor="middle" fill="#344450">89.1</text>
+<text x="175" y="203" text-anchor="middle" fill="#344450" font-weight="bold">Predicted stability score</text>
+<circle cx="299.6" cy="43.2" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="287.1" cy="43.4" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="283" cy="45.4" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="267.6" cy="47" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="258.6" cy="98.9" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="258.4" cy="99.3" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="254.7" cy="99.4" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="252.3" cy="103.2" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="252.2" cy="106.3" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="240.6" cy="109" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="231.9" cy="120.6" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="231.8" cy="126.9" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="231.4" cy="128.2" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="228.1" cy="129.7" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="226.4" cy="129.8" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="218.3" cy="135.1" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="212.3" cy="136.7" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="210.6" cy="136.9" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="197.5" cy="137.8" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="184" cy="138.1" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="180.7" cy="138.4" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="179.9" cy="138.5" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="179.3" cy="138.5" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="143.7" cy="144.1" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="135.3" cy="148" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="98.5" cy="148" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="90.6" cy="148.3" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<circle cx="57.3" cy="148.5" r="3.6" fill="#16649b" stroke="white" stroke-width="0.7"/>
+<path d="M299.6 43.2L270.6 56H227" fill="none" stroke="#b75419" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="299.6" cy="43.2" r="4.8" fill="#b75419" stroke="white" stroke-width="0.7"/>
+<text x="222" y="61" text-anchor="end" fill="#b75419" font-weight="bold">(89.13, 302)</text>
+<path d="M231.8 126.9L202.8 103H132" fill="none" stroke="#b75419" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="231.8" cy="126.9" r="4.8" fill="#b75419" stroke="white" stroke-width="0.7"/>
+<text x="127" y="108" text-anchor="end" fill="#b75419" font-weight="bold">(89.03, 292)</text>
+</svg>

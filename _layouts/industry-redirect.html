@@ -1,0 +1,15 @@
+{% assign locale = site.data.locales[page.lang] %}
+{% assign destination = locale.routes.industry | relative_url | append: '#' | append: page.project %}
+<!DOCTYPE html>
+<html lang="{{ locale.html_lang }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="0; url={{ destination }}">
+    <link rel="canonical" href="{{ locale.routes.industry | absolute_url }}">
+    <title>{{ locale.industry }}</title>
+</head>
+<body>
+    <a href="{{ destination }}">{{ locale.project_details }}</a>
+</body>
+</html>

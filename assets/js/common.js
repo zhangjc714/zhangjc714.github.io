@@ -1,8 +1,19 @@
 // aHR0cHM6Ly9naXRodWIuY29tL2x1b3N0MjYvYWNhZGVtaWMtaG9tZXBhZ2U=
 $(function () {
-    $('#navbarResponsive a[href$="#industry"]').on('click', function () {
-        $('#navbarResponsive.show').collapse('hide');
-    });
+    // Keep the current project in view when switching languages.
+    const projectNav = document.getElementById('navbar-project');
+    if (projectNav) {
+        const languageLink = document.querySelector('#navbarResponsive a[hreflang]');
+        const updateProjectLink = function () {
+            const project = projectNav.querySelector('.active');
+            languageLink.hash = project ? project.hash : '';
+        };
+        // ScrollSpy clears the last active link at the top without firing an activation event.
+        new MutationObserver(updateProjectLink).observe(projectNav, {
+            subtree: true, attributeFilter: ['class']
+        });
+        updateProjectLink();
+    }
 
     const lazyLoadOptions = {
         scrollDirection: 'vertical',

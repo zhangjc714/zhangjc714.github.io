@@ -1,0 +1,58 @@
+<mxfile host="Electron" type="device">
+  <diagram id="xinyu-productivity-zh" name="高炉利用系数">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="0" pageWidth="560" pageHeight="407" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="metric" value="高炉利用系数 [t/(m³·d)]" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Microsoft YaHei;fontSize=30;fontStyle=1;fontColor=#153756;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="560" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="grid-0" style="edgeStyle=none;rounded=0;html=0;strokeColor=#698397;strokeWidth=2.5;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="74" y="348" as="sourcePoint"/><mxPoint x="544" y="348" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="tick-label-0" value="0" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Microsoft YaHei;fontSize=24;fontStyle=0;fontColor=#4F6476;" vertex="1" parent="1">
+          <mxGeometry x="0" y="330" width="52" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="grid-1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#DEE6EC;strokeWidth=1.7;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="74" y="218.5" as="sourcePoint"/><mxPoint x="544" y="218.5" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="tick-label-1" value="1.5" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Microsoft YaHei;fontSize=24;fontStyle=0;fontColor=#4F6476;" vertex="1" parent="1">
+          <mxGeometry x="0" y="200.5" width="52" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="tick-top" style="edgeStyle=none;rounded=0;html=0;strokeColor=#698397;strokeWidth=2.5;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="64" y="89" as="sourcePoint"/><mxPoint x="74" y="89" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="tick-label-2" value="3" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Microsoft YaHei;fontSize=24;fontStyle=0;fontColor=#4F6476;" vertex="1" parent="1">
+          <mxGeometry x="0" y="71" width="52" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="scale" style="edgeStyle=none;rounded=0;html=0;strokeColor=#698397;strokeWidth=2.5;endArrow=none;startArrow=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="74" y="348" as="sourcePoint"/><mxPoint x="74" y="89" as="targetPoint"/></mxGeometry>
+        </mxCell>
+        <mxCell id="baseline-bar" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#96A8B7;" vertex="1" parent="1">
+          <mxGeometry x="106.5" y="111" width="119" height="237" as="geometry"/>
+        </mxCell>
+        <mxCell id="baseline-value" value="2.745" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#43596B;" vertex="1" parent="1">
+          <mxGeometry x="94" y="63" width="144" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="baseline-caption" value="优化前" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Microsoft YaHei;fontSize=28;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="59" y="357" width="214" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="predicted-bar" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#146DAB;" vertex="1" parent="1">
+          <mxGeometry x="392.5" y="105.65" width="119" height="242.35" as="geometry"/>
+        </mxCell>
+        <mxCell id="predicted-value" value="2.807" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#146DAB;" vertex="1" parent="1">
+          <mxGeometry x="380" y="57.650000000000006" width="144" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="predicted-caption" value="优化后（预测）" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Microsoft YaHei;fontSize=28;fontStyle=0;fontColor=#25455F;" vertex="1" parent="1">
+          <mxGeometry x="345" y="357" width="214" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="gain-label" value="+2.26%" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;spacing=0;fontFamily=Microsoft YaHei;fontSize=34;fontStyle=1;fontColor=#B6530B;" vertex="1" parent="1">
+          <mxGeometry x="233" y="45.650000000000006" width="152" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="gain-arrow" style="edgeStyle=none;curved=1;html=0;strokeColor=#E57A15;strokeWidth=9;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="242" y="108" as="sourcePoint"/><mxPoint x="376" y="93.65" as="targetPoint"/><Array as="points"><mxPoint x="313" y="153"/></Array></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

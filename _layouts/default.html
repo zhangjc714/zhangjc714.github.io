@@ -2,15 +2,10 @@
 {% assign locale = site.data.locales[page.lang] %}
 {% assign profile = site.data.profile %}
 {% assign other_locale = site.data.locales[locale.alternate] %}
-{% assign route_key = page.project | default: page.section %}
-{% assign other_route = other_locale.routes[route_key] %}
-{% if page.project %}
-    {% assign project = site.data.industry | where: "id", page.project | first %}
-    {% assign page_title = project.title[page.lang] %}
-{% endif %}
-{% assign canonical_route = locale.routes[route_key] %}
-{% assign meta_title = page_title | default: locale[page.section] %}
-{% assign meta_description = page.intro | default: locale.descriptions[page.section] %}
+{% assign other_route = other_locale.routes[page.section] %}
+{% assign canonical_route = locale.routes[page.section] %}
+{% assign meta_title = locale[page.section] %}
+{% assign meta_description = locale.descriptions[page.section] %}
 {% if page.layout == 'publication' %}
     {% include publication_data.html %}
     {% assign canonical_route = page.url %}
