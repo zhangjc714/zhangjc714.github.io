@@ -5,14 +5,20 @@ layout: default
 {% include publication_data.html %}
 {% assign contributions = paper.contributions %}
 {% assign contributions_lang = paper.contributions_lang | default: 'en' %}
+{% assign back_url = locale.routes.publications | relative_url %}
+{% assign back_label = locale.all_publications %}
+{% if paper.kind == 'patent' %}
+    {% assign back_url = back_url | append: '?type=patent' %}
+    {% assign back_label = locale.back_to_patents %}
+{% endif %}
 {% if page.lang == 'zh' and paper.contributions_zh %}
     {% assign contributions = paper.contributions_zh %}
     {% assign contributions_lang = locale.html_lang %}
 {% endif %}
 
 <div class="paper-reader mx-auto">
-    <a class="paper-back" href="{{ locale.routes.publications | relative_url }}#paper-{{ paper.slug }}">
-        <i class="fas fa-arrow-left" aria-hidden="true"></i> {{ locale.all_publications }}
+    <a class="paper-back" href="{{ back_url }}#paper-{{ paper.slug }}">
+        <i class="fas fa-arrow-left" aria-hidden="true"></i> {{ back_label }}
     </a>
     <article class="paper-detail bg-white rounded-xl shadow-sm">
         <header>
@@ -22,6 +28,13 @@ layout: default
                 {% include widgets/publication_badges.html %}
             </h1>
             <p class="paper-authors">{% include widgets/author_list.html %}</p>
+            {% if paper.kind == 'patent' %}
+            <p class="publication-summary">
+                {% if paper.patent_number %}<span class="text-nowrap">{{ locale.patent_number }} {{ paper.patent_number | escape }}</span> ·{% endif %}
+                {{ locale.grant_date }} <time datetime="{{ paper.grant_date }}">{{ paper.grant_date | date: locale.grant_date_format }}</time>
+                · {{ locale.patent_holder }} {{ paper.patent_holder[page.lang] | escape }}
+            </p>
+            {% endif %}
             {% include widgets/publication_links.html %}
         </header>
 

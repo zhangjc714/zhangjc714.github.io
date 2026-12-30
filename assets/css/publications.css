@@ -22,11 +22,10 @@
     align-items: center;
     gap: 1.35rem;
     padding: 1.35rem;
-    border-top: 1px solid var(--line);
 }
 
-.publication-item:first-of-type {
-    border-top: 0;
+.publication-item:not([hidden]) ~ .publication-item:not([hidden]) {
+    border-top: 1px solid var(--line);
 }
 
 #selected-publications > h2 {

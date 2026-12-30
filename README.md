@@ -18,7 +18,7 @@ bundle exec jekyll serve
 ## 更新内容
 
 - 在 `_data/profile.yml` 更新简介、经历和个人链接。侧栏用 `email`、`location` 和 `institution` 显示邮箱、地点和学校。`portrait_url` 留空时显示灰色圆形默认头像。
-- 在 `_data/industry.yml` 更新产学合作项目的中英文内容。首页和详情页共用项目名称、合作单位、参与时间与结构图。独立页面为 `/industry.html` 和 `/industry-zh.html`，首页的项目详情链接使用 `#pangang` 和 `#xinyu` 定位。原来的四个项目地址保留为跳转页。
+- 在 `_data/industry.yml` 更新企业项目的中英文内容。首页和详情页共用项目名称、合作单位、参与时间与结构图。独立页面为 `/industry.html` 和 `/industry-zh.html`，首页的项目详情链接使用 `#pangang` 和 `#xinyu` 定位。原来的四个项目地址保留为跳转页。
 - 用 draw.io 编辑 `_diagrams/industry/` 下的系统架构图、攀钢趋势图、新钢预测曲线和动态优化前后对比图，将同名 SVG 导出至 `assets/images/industry/`。架构图按项目 ID 和语言命名，例如 `pangang-zh.svg`。结果配图按 `chart` 字段和语言命名。新钢动态优化的第二张图使用 `companion_chart` 字段，替代文本写在 `companion_alt` 中。新钢静态优化方案对比沿用原有 SVG。源图虽不参与 Jekyll 构建，仍会出现在仓库中。图稿和网页都应避免包含原始记录、精确生产时间、现场操作参数组合和企业内部照片。
 
 ## 维护论文

@@ -2,14 +2,12 @@
 {% assign profile = site.data.profile %}
 {% assign pubs = site.publications | where_exp: "paper", "paper.selected_order" | sort: "selected_order" %}
 
-<div class="row">
-    <div class="col-lg-3 col-md-4 home-sidebar">
+<div class="home-layout">
+    <div class="home-sidebar">
         {% include widgets/profile_card_mini.html %}
     </div>
-    <div class="col-lg-9 col-md-8 home-content">
-        {% include widgets/profile_card_bio_only.html %}
-        {% include widgets/experience_card.html %}
-        {% include widgets/industry_card.html %}
-        {% include widgets/publication_card.html publications=pubs %}
-    </div>
+    {% include widgets/profile_card_bio_only.html %}
+    {% include widgets/experience_card.html %}
+    {% include widgets/industry_card.html %}
+    {% include widgets/publication_card.html publications=pubs %}
 </div>

@@ -1,6 +1,6 @@
 {% assign locale = site.data.locales[page.lang] %}
 {% assign pubs_by_year = site.publications | sort: 'year' | reverse | group_by: 'year' %}
-{% assign kinds = 'all,journal,conference' | split: ',' %}
+{% assign kinds = 'all,journal,conference,patent' | split: ',' %}
 
 <div class="row publication-index">
     <div class="col-12 col-lg-10">

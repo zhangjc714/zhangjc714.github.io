@@ -1,6 +1,6 @@
 <div class="publication-actions">
     <a href="{{ paper.url_external | escape }}" target="_blank" rel="noopener">
-        <i class="far fa-file-alt" aria-hidden="true"></i> {{ locale.paper }}
+        <i class="far fa-file-alt" aria-hidden="true"></i> {% if paper.kind == 'patent' %}{{ locale.patent_document }}{% else %}{{ locale.paper }}{% endif %}
     </a>
     {% if paper.code %}
     <a href="{{ paper.code | escape }}" target="_blank" rel="noopener">

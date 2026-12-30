@@ -79,6 +79,10 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 400;
 }
 
+.text-profile-bio > :last-child {
+    margin-bottom: 0;
+}
+
 .navbar {
     background-color: rgba(255, 255, 255, 0.6) !important;
     backdrop-filter: blur(16px);
@@ -257,6 +261,53 @@ div.lazy {
     font-size: 100%;
 }
 
+.home-layout {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "profile"
+        "about"
+        "experience"
+        "industry"
+        "publications";
+}
+
+.home-sidebar {
+    grid-area: profile;
+}
+
+.home-about {
+    grid-area: about;
+    align-self: start;
+}
+
+.home-experience {
+    grid-area: experience;
+    align-self: stretch;
+}
+
+.home-layout > #industry {
+    grid-area: industry;
+}
+
+.home-layout > #selected-publications {
+    grid-area: publications;
+}
+
+.home-layout #industry-heading {
+    gap: .25rem .5rem;
+}
+
+.home-projects > article + article {
+    border-block-start: 1px solid #dee2e6;
+}
+
+.home-project-image {
+    max-width: 16rem;
+    margin-inline: auto;
+}
+
 .profile-card {
     top: 5rem;
     padding: 1.5rem 1.5rem 1rem;
@@ -308,20 +359,24 @@ div.lazy {
     color: #a6ce39;
 }
 
-@media (min-width: 1200px) {
-    .profile-card {
-        padding-inline: 1.25rem;
+@media (min-width: 768px) {
+    .home-layout {
+        grid-template-columns: minmax(14rem, 27%) minmax(0, 1fr);
+        grid-template-areas:
+            "profile about"
+            "profile experience"
+            "profile industry"
+            "profile publications";
     }
-}
 
-@media (min-width: 768px) and (max-width: 1199.98px) {
-    .home-sidebar {
-        min-width: 17.5rem;
+    .home-projects {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .home-content {
-        flex: 1 1 0;
-        min-width: 0;
+    .home-projects > article + article {
+        border-block-start: 0;
+        border-inline-start: 1px solid #dee2e6;
     }
 
     .profile-card {
@@ -330,6 +385,29 @@ div.lazy {
 
     .profile-row {
         gap: 0.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .home-page .container-lg {
+        max-width: 90rem;
+    }
+
+    .home-layout {
+        grid-template-columns: 13.5rem minmax(0, 1.85fr) minmax(0, 1fr);
+        grid-template-areas:
+            "profile about experience"
+            "profile industry industry"
+            "profile publications publications";
+        gap: clamp(1rem, 1.25vw, 1.25rem);
+    }
+
+    .home-layout .profile-email {
+        font-size: .8125rem;
+    }
+
+    .home-layout .publication-item {
+        grid-template-columns: min(24%, 14rem) minmax(0, 1fr);
     }
 }
 
