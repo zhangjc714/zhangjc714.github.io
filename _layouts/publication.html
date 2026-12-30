@@ -1,0 +1,56 @@
+---
+layout: default
+---
+{% assign locale = site.data.locales[page.lang] %}
+{% include publication_data.html %}
+{% assign contributions = paper.contributions %}
+{% assign contributions_lang = paper.contributions_lang | default: 'en' %}
+{% if page.lang == 'zh' and paper.contributions_zh %}
+    {% assign contributions = paper.contributions_zh %}
+    {% assign contributions_lang = locale.html_lang %}
+{% endif %}
+
+<div class="paper-reader mx-auto">
+    <a class="paper-back" href="{{ locale.routes.publications | relative_url }}#paper-{{ paper.slug }}">
+        <i class="fas fa-arrow-left" aria-hidden="true"></i> {{ locale.all_publications }}
+    </a>
+    <article class="paper-detail bg-white rounded-xl shadow-sm">
+        <header>
+            {% include widgets/publication_venue.html %}
+            <h1 lang="{% if paper.title[page.lang] %}{{ locale.html_lang }}{% else %}en{% endif %}">
+                {{ paper_title | escape }}
+                {% include widgets/publication_badges.html %}
+            </h1>
+            <p class="paper-authors">{% include widgets/author_list.html %}</p>
+            {% include widgets/publication_links.html %}
+        </header>
+
+        <div class="paper-highlight">
+            <p class="publication-summary">{{ paper.summary[page.lang] | escape }}</p>
+            {% if paper.cover %}
+            <figure>
+                <a class="paper-image" href="{{ paper.cover | relative_url }}" target="_blank" rel="noopener" title="{{ locale.view_figure }}">
+                    <img class="img-fluid" src="{{ paper.cover | relative_url }}" alt="{{ paper.cover_alt[page.lang] | escape }}">
+                </a>
+                <figcaption>
+                    <span>{{ paper.cover_alt[page.lang] | escape }}</span>
+                    <a href="{{ paper.cover | relative_url }}" target="_blank" rel="noopener"><i class="fas fa-expand-alt" aria-hidden="true"></i> {{ locale.view_figure }}</a>
+                </figcaption>
+            </figure>
+            {% endif %}
+        </div>
+
+        <section>
+            <h2>{{ locale.abstract }}</h2>
+            <p lang="{% if paper.abstract[page.lang] %}{{ locale.html_lang }}{% else %}en{% endif %}">{{ paper.abstract[page.lang] | default: paper.abstract.en | escape }}</p>
+        </section>
+        <section>
+            <h2>{{ locale.contributions }}</h2>
+            <ol class="paper-contributions" lang="{{ contributions_lang }}">
+                {% for point in contributions %}
+                <li>{{ point | escape }}</li>
+                {% endfor %}
+            </ol>
+        </section>
+    </article>
+</div>

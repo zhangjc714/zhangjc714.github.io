@@ -23,10 +23,17 @@ en:
   view_all: view all
   view_figure: Open figure
   all_publications: All publications
+  paper_types: Publication type
+  all: All
+  journal: Journals
+  conference: Conferences
+  abstract: Abstract
+  contributions: Key contributions
+  paper_path: /publications/
   years: Publications by year
   paper: Paper
   code: Code
-  online_first: published online
+  online_first: Published online
   equal_contribution: Equal contribution
   corresponding_author: Corresponding author
   best_student_paper: Best Student Paper Award
@@ -57,11 +64,18 @@ zh:
   view_all: 查看全部
   view_figure: 打开论文配图
   all_publications: 全部论文
+  paper_types: 论文类型
+  all: 全部
+  journal: 期刊论文
+  conference: 会议论文
+  abstract: 摘要
+  contributions: 主要贡献
+  paper_path: /zh/publications/
   years: 按年份浏览论文
   paper: 论文
   code: 代码
   online_first: 在线发表
-  equal_contribution: 共同第一作者
+  equal_contribution: 共同贡献
   corresponding_author: 通讯作者
   best_student_paper: 最佳学生论文奖
   back_to_top: 返回顶部

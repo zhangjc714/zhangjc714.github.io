@@ -1,7 +1,11 @@
-{%- for author in include.authors -%}
+{%- assign authors = paper.authors -%}
+{%- if page.lang == 'en' -%}
+    {%- assign authors = paper.authors_en | default: authors -%}
+{%- endif -%}
+{%- for author in authors -%}
     {%- assign name = author | remove: "*" | remove: "†" -%}
-    <span class="text-body">
-        {%- if name == profile.name.en or name == profile.name.zh -%}
+    <span>
+        {%- if name == site.data.profile.name.en or name == site.data.profile.name.zh -%}
             <strong>{{ name | escape }}</strong>
         {%- else -%}
             {{ name | escape }}

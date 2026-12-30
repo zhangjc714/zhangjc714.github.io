@@ -1,0 +1,10 @@
+<div class="publication-actions">
+    <a href="{{ paper.url_external | escape }}" target="_blank" rel="noopener">
+        <i class="far fa-file-alt" aria-hidden="true"></i> {{ locale.paper }}
+    </a>
+    {% if paper.code %}
+    <a href="{{ paper.code | escape }}" target="_blank" rel="noopener">
+        <i class="fab fa-github" aria-hidden="true"></i> {{ locale.code }}
+    </a>
+    {% endif %}
+</div>

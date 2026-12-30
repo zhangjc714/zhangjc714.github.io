@@ -1,23 +1,44 @@
 {% assign locale = site.data.locales[page.lang] %}
-{% assign profile = site.data.profile %}
-{% assign pubs_by_year = site.publications | sort: "year" | reverse | group_by: "year" %}
+{% assign pubs_by_year = site.publications | sort: 'year' | reverse | group_by: 'year' %}
+{% assign kinds = 'all,journal,conference' | split: ',' %}
 
-<div class="row">
+<div class="row publication-index">
     <div class="col-12 col-lg-10">
-        {% for year in pubs_by_year %}
-        <h2 class="pt-4" id="year-{{ year.name }}" style="scroll-margin-top: 3.5rem;">{{ year.name }}</h2>
-        <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
-            {% for item in year.items %}
-                {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last %}
-            {% endfor %}
+        <h1 class="h2 mb-3">{{ locale.publications }}</h1>
+        <div class="publication-toolbar">
+            <div class="publication-filters" role="group" aria-label="{{ locale.paper_types }}" hidden>
+                {% for kind in kinds %}
+                    {% if kind == 'all' %}
+                        {% assign count = site.publications | size %}
+                    {% else %}
+                        {% assign count = site.publications | where: 'kind', kind | size %}
+                    {% endif %}
+                    <button type="button" data-filter="{{ kind }}" aria-pressed="{% if kind == 'all' %}true{% else %}false{% endif %}">
+                        {{ locale[kind] }} <span>{{ count }}</span>
+                    </button>
+                {% endfor %}
+            </div>
+            <div class="publication-legend">
+                <span><sup>*</sup> {{ locale.corresponding_author }}</span>
+                <span><sup>†</sup> {{ locale.equal_contribution }}</span>
+            </div>
         </div>
+        {% for year in pubs_by_year %}
+        <section class="publication-year" id="year-{{ year.name }}">
+            <h2 class="h4">{{ year.name }}</h2>
+            <div class="bg-white shadow-sm rounded-xl">
+                {% for item in year.items %}
+                    {% include widgets/publication_item.html item=item %}
+                {% endfor %}
+            </div>
+        </section>
         {% endfor %}
     </div>
 
     <div class="col-2 d-none d-lg-block">
-        <nav id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px" aria-label="{{ locale.years }}">
+        <nav id="navbar-year" class="nav nav-pills flex-column sticky-top" aria-label="{{ locale.years }}">
             {% for year in pubs_by_year %}
-            <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
+            <a class="nav-link" href="#year-{{ year.name }}">{{ year.name }}</a>
             {% endfor %}
         </nav>
     </div>

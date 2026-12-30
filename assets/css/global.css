@@ -96,20 +96,6 @@ h1, h2, h3, h4, h5, h6,
     white-space: nowrap;
 }
 
-.publication-cover {
-    display: block;
-    width: 100%;
-    aspect-ratio: 3 / 2;
-    object-fit: contain;
-    padding: 0.25rem;
-}
-
-@media (max-width: 575.98px) {
-    .publication-item h5 {
-        font-size: 1rem;
-    }
-}
-
 .abstract-body {
     min-height: 100px;
 }

@@ -1,0 +1,6 @@
+{% if paper.note == 'best_student_paper' %}
+<span class="publication-award" lang="{{ locale.html_lang }}"><i class="fas fa-trophy" aria-hidden="true"></i> {{ locale.best_student_paper }}</span>
+{% endif %}
+{% if paper.online_first %}
+<span class="publication-online" lang="{{ locale.html_lang }}">{{ locale.online_first }}</span>
+{% endif %}

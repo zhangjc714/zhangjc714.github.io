@@ -19,4 +19,10 @@ bundle exec jekyll serve
 
 - 在 `_data/profile.yml` 更新简介、经历和个人链接。侧栏用 `email`、`location` 和 `institution` 显示邮箱、地点和学校。`portrait_url` 留空时显示灰色圆形默认头像。
 - 在 `_data/industry.yml` 更新产学合作项目的标题和首页摘要。攀钢与新钢的英文详情页分别为 `pangang.md` 和 `xinyu.md`，中文页为 `pangang-zh.md` 和 `xinyu-zh.md`。图表存放在 `assets/images/industry/`，模板会在 `figure` 路径后加上 `-en.svg` 或 `-zh.svg`。
-- 在 `_publications/` 增加论文。两种语言共用一份论文数据。英文标题采用句式大小写，标题及副标题首词大写，保留专有名词和缩写的大小写。给作者姓名追加 `*` 标示通讯作者，追加 `†` 标示共同第一作者。用 `code` 填写代码仓库地址，用 `selected_order` 指定论文在首页精选中的序号。论文配图存放在 `assets/images/publications/`，用 `cover` 填写路径，并在 `cover_alt` 中提供中英文说明。
+
+## 维护论文
+
+1. 以 `_publications/lead.md` 为例，新建 `_publications/<论文标识>.md`。在 `zh/publications/` 下复制一份 `lead.html` 并改为相同标识的 HTML 文件名。该文件仅提供中文入口，Jekyll 按文件名读取同一份论文数据。两个详情地址分别为 `/publications/<论文标识>.html` 和 `/zh/publications/<论文标识>.html`。
+2. 用 `kind` 区分期刊（`journal`）和会议（`conference`），用 `year` 指定出版年。英文标题采用句式大小写，标题及副标题首词大写，保留专有名词和缩写的大小写。在作者姓名后用 `*` 标示通讯作者、`†` 标示共同贡献。用 `url_external` 填写论文链接，有公开代码时填写 `code`。需要在首页展示时填写 `selected_order`。
+3. 在 `summary` 填写中英文一句话总结，卡片和详情自动共用。配图放在 `assets/images/publications/`，用 `cover` 填写路径，在 `cover_alt` 中提供中英文图号及说明。
+4. 在 `abstract.en` 和 `abstract.zh` 中填写中英文摘要，优先使用论文自带的双语摘要。用 `contributions` 保留论文原文，在 `contributions_zh` 逐条填写中文译文。贡献原文为中文时设 `contributions_lang: zh-CN`，无需重复填写译文。未单列贡献的论文可摘录引言或结论原句，用 `excerpt_from` 指明 `introduction` 或 `conclusion`。

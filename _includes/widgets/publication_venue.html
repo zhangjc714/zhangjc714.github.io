@@ -1,0 +1,4 @@
+<p class="publication-venue">
+    <span lang="{% if paper.venue[page.lang] %}{{ locale.html_lang }}{% else %}en{% endif %}">{{ paper.venue[page.lang] | default: paper.venue.en | escape }}</span>
+    <span class="text-nowrap">· {{ paper.year }}</span>
+</p>

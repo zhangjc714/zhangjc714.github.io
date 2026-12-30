@@ -1,0 +1,4 @@
+{% comment %}Both language routes use the same collection document and filename.{% endcomment %}
+{% assign paper_slug = page.url | split: '/' | last | remove: '.html' %}
+{% assign paper = site.publications | where: 'slug', paper_slug | first %}
+{% assign paper_title = paper.title[page.lang] | default: paper.title.en %}

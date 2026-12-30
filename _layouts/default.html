@@ -8,21 +8,34 @@
     {% assign project = site.data.industry | where: "id", page.project | first %}
     {% assign page_title = project.title[page.lang] %}
 {% endif %}
+{% assign canonical_route = locale.routes[route_key] %}
+{% assign meta_title = page_title | default: locale[page.section] %}
+{% assign meta_description = page.intro | default: locale.descriptions[page.section] %}
+{% if page.layout == 'publication' %}
+    {% include publication_data.html %}
+    {% assign canonical_route = page.url %}
+    {% assign other_route = other_locale.paper_path | append: paper.slug | append: '.html' %}
+    {% assign meta_title = paper_title %}
+    {% assign meta_description = paper.summary[page.lang] %}
+{% endif %}
 <html lang="{{ locale.html_lang }}">
 <!-- Template: https://github.com/luost26/academic-homepage -->
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="{{ page.intro | default: locale.descriptions[page.section] | escape }}">
-    <title>{{ page_title | default: locale[page.section] | escape }} - {{ profile.name[page.lang] | escape }}</title>
-    <link rel="canonical" href="{{ locale.routes[route_key] | absolute_url }}">
+    <meta name="description" content="{{ meta_description | escape }}">
+    <title>{{ meta_title | escape }} - {{ profile.name[page.lang] | escape }}</title>
+    <link rel="canonical" href="{{ canonical_route | absolute_url }}">
     <link rel="alternate" hreflang="{{ other_locale.html_lang }}" href="{{ other_route | absolute_url }}">
     <link rel="stylesheet" href="{{ '/assets/vendor/bootstrap/bootstrap.min.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/vendor/fontawesome/css/all.min.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/vendor/fonts/fonts.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/global.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% if page.section == 'home' or page.section == 'publications' %}
+    <link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% endif %}
 </head>
-<body id="top" class="bg-light d-flex flex-column min-vh-100"{% if page.section == 'publications' %} data-spy="scroll" data-target="#navbar-year" data-offset="100"{% endif %}>
+<body id="top" class="bg-light d-flex flex-column min-vh-100"{% if page.section == 'publications' and page.layout != 'publication' %} data-spy="scroll" data-target="#navbar-year" data-offset="100"{% elsif page.section == 'industry' %} data-spy="scroll" data-target="#navbar-project" data-offset="100"{% endif %}>
     {% include navbar.html %}
     <main class="flex-grow-1 flex-shrink-0 container-lg">
         {{ content }}
@@ -34,6 +47,9 @@
     <script src="{{ '/assets/vendor/bootstrap/bootstrap.bundle.min.js' | relative_url }}"></script>
     <script src="{{ '/assets/vendor/masonry/masonry.pkgd.min.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/common.js' | relative_url }}"></script>
+    {% if page.section == 'publications' and page.layout != 'publication' %}
+    <script src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    {% endif %}
     <script src="{{ '/assets/js/bubble_visual_hash.js' | relative_url }}"></script>
 </body>
 </html>

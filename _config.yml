@@ -6,7 +6,23 @@ kramdown:
 
 collections:
   publications:
-    output: false
+    output: true
+    permalink: /publications/:name.html
+
+defaults:
+  - scope:
+      type: publications
+      path: ""
+    values:
+      layout: publication
+      section: publications
+      lang: en
+  - scope:
+      path: "zh/publications"
+    values:
+      layout: publication
+      section: publications
+      lang: zh
 
 exclude:
   - preview.bat
